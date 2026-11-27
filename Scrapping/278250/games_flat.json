@@ -1,0 +1,1037 @@
+[
+  {
+    "group_id": 75,
+    "group_name": "区块链彩",
+    "code": "YGSSC",
+    "name": "EOS阳光时时彩",
+    "type": "SSC",
+    "icon": "https://278250.com/public/uploads/default/XUFvSuh0MoLnQX0M.png",
+    "region": null
+  },
+  {
+    "group_id": 75,
+    "group_name": "区块链彩",
+    "code": "YGPK10",
+    "name": "EOS阳光赛车",
+    "type": "PK10",
+    "icon": "https://278250.com/public/uploads/default/y6udzx6mTcAJg1qD.png",
+    "region": null
+  },
+  {
+    "group_id": 75,
+    "group_name": "区块链彩",
+    "code": "YG11X5",
+    "name": "EOS阳光11选5",
+    "type": "11X5",
+    "icon": "https://278250.com/public/uploads/default/htsQClVbqAVCV7y2.png",
+    "region": null
+  },
+  {
+    "group_id": 75,
+    "group_name": "区块链彩",
+    "code": "YGK3",
+    "name": "EOS阳光快三",
+    "type": "K3",
+    "icon": "https://278250.com/public/uploads/default/7SgKEsOJZRwTc9aV.png",
+    "region": null
+  },
+  {
+    "group_id": 75,
+    "group_name": "区块链彩",
+    "code": "YG28",
+    "name": "EOS阳光28",
+    "type": "PC28",
+    "icon": "https://278250.com/public/uploads/default/EaAUdXarTIVGi1vl.jpg",
+    "region": null
+  },
+  {
+    "group_id": 75,
+    "group_name": "区块链彩",
+    "code": "BABTBFFC",
+    "name": "币安比特币分分彩",
+    "type": "SSC",
+    "icon": "https://278250.com/public/uploads/default/y0LNLiTSr7mODL82.png",
+    "region": null
+  },
+  {
+    "group_id": 75,
+    "group_name": "区块链彩",
+    "code": "BABTB3FC",
+    "name": "币安比特币3分彩",
+    "type": "SSC",
+    "icon": "https://278250.com/public/uploads/default/NqPeW4GuOPJoKkDy.png",
+    "region": null
+  },
+  {
+    "group_id": 75,
+    "group_name": "区块链彩",
+    "code": "BABTB5FC",
+    "name": "币安比特币5分彩",
+    "type": "SSC",
+    "icon": "https://278250.com/public/uploads/default/BZbBy64uECQeRA07.png",
+    "region": null
+  },
+  {
+    "group_id": 76,
+    "group_name": "星座彩",
+    "code": "TCT5FC",
+    "name": "天蝎五分彩",
+    "type": "SSC",
+    "icon": "https://278250.com/public/uploads/default/w9qKadrglDw6biCt.png",
+    "region": null
+  },
+  {
+    "group_id": 76,
+    "group_name": "星座彩",
+    "code": "TCFFC",
+    "name": "天秤分分彩",
+    "type": "SSC",
+    "icon": "https://278250.com/public/uploads/default/tfzvcxWRMjFtly1A.png",
+    "region": null
+  },
+  {
+    "group_id": 76,
+    "group_name": "星座彩",
+    "code": "TCS5FC",
+    "name": "双子时时彩",
+    "type": "SSC",
+    "icon": "https://278250.com/public/uploads/default/QtKidLoyXuf1ZUaG.png",
+    "region": null
+  },
+  {
+    "group_id": 76,
+    "group_name": "星座彩",
+    "code": "TCSPK10",
+    "name": "射手赛车",
+    "type": "PK10",
+    "icon": "https://278250.com/public/uploads/default/s65zGbJUom2WdHa8.png",
+    "region": null
+  },
+  {
+    "group_id": 76,
+    "group_name": "星座彩",
+    "code": "TCJPK10",
+    "name": "巨蟹快艇",
+    "type": "PK10",
+    "icon": "https://278250.com/public/uploads/develop/bTqBCQ0khfUuRg9z.png",
+    "region": null
+  },
+  {
+    "group_id": 76,
+    "group_name": "星座彩",
+    "code": "TC11X5",
+    "name": "双鱼11选5",
+    "type": "11X5",
+    "icon": "https://278250.com/public/uploads/default/B8jkVJ0Ozj4BNK2V.png",
+    "region": null
+  },
+  {
+    "group_id": 76,
+    "group_name": "星座彩",
+    "code": "TCSK3",
+    "name": "金牛快三",
+    "type": "K3",
+    "icon": "https://278250.com/public/uploads/default/z1qUsYGNrhpHwz8L.png",
+    "region": null
+  },
+  {
+    "group_id": 76,
+    "group_name": "星座彩",
+    "code": "TCBK3",
+    "name": "白羊快三",
+    "type": "K3",
+    "icon": "https://278250.com/public/uploads/develop/8dNXmJK0HTDFZD11.png",
+    "region": null
+  },
+  {
+    "group_id": 76,
+    "group_name": "星座彩",
+    "code": "TCL28",
+    "name": "狮子28",
+    "type": "PC28",
+    "icon": "https://278250.com/public/uploads/develop/pOhF9hbwQhDVSTA7.png",
+    "region": null
+  },
+  {
+    "group_id": 76,
+    "group_name": "星座彩",
+    "code": "TCS28",
+    "name": "双子28",
+    "type": "PC28",
+    "icon": "https://278250.com/public/uploads/default/urkeAkagiWHd3Ddd.png",
+    "region": null
+  },
+  {
+    "group_id": 76,
+    "group_name": "星座彩",
+    "code": "TCSLHC",
+    "name": "水瓶六合彩",
+    "type": "LHC",
+    "icon": "https://278250.com/public/uploads/develop/qk9Le07d81QwWxHb.png",
+    "region": null
+  },
+  {
+    "group_id": 76,
+    "group_name": "星座彩",
+    "code": "TCMKLSF",
+    "name": "摩羯快乐十分",
+    "type": "KLSF",
+    "icon": "https://278250.com/public/uploads/develop/hunGIbyvbGZg9FN0.png",
+    "region": null
+  },
+  {
+    "group_id": 136,
+    "group_name": "天成彩",
+    "code": "TCG1FPK10",
+    "name": "天成飞艇",
+    "type": "PK10",
+    "icon": "https://278250.com/public/uploads/develop/ZFo6wKjk6VWH6TeS.png",
+    "region": null
+  },
+  {
+    "group_id": 136,
+    "group_name": "天成彩",
+    "code": "TCGPK10",
+    "name": "天成PK10",
+    "type": "PK10",
+    "icon": "https://278250.com/public/uploads/develop/loruI1GJ4DmlknvC.png",
+    "region": null
+  },
+  {
+    "group_id": 136,
+    "group_name": "天成彩",
+    "code": "TCGFFC",
+    "name": "天成分分彩",
+    "type": "SSC",
+    "icon": "https://278250.com/public/uploads/default/VcfDCWtZPQJnuWzO.png",
+    "region": null
+  },
+  {
+    "group_id": 136,
+    "group_name": "天成彩",
+    "code": "TCGSSC",
+    "name": "天成5分彩",
+    "type": "SSC",
+    "icon": "https://278250.com/public/uploads/default/XmNBhS97hwHsfY8n.png",
+    "region": null
+  },
+  {
+    "group_id": 136,
+    "group_name": "天成彩",
+    "code": "TCGWFC",
+    "name": "天成1.5分彩",
+    "type": "SSC",
+    "icon": "https://278250.com/public/uploads/default/61W030QA9tfPljkV.png",
+    "region": null
+  },
+  {
+    "group_id": 136,
+    "group_name": "天成彩",
+    "code": "TCGLHC",
+    "name": "天成六合彩",
+    "type": "LHC",
+    "icon": "https://278250.com/public/uploads/develop/PqAKRNbe3tlOJnsa.png",
+    "region": null
+  },
+  {
+    "group_id": 136,
+    "group_name": "天成彩",
+    "code": "TCG28",
+    "name": "天成28",
+    "type": "PC28",
+    "icon": "https://278250.com/public/uploads/develop/kzQ2BQ81pPCYSonM.png",
+    "region": null
+  },
+  {
+    "group_id": 136,
+    "group_name": "天成彩",
+    "code": "TCG11X5",
+    "name": "天成11选5",
+    "type": "11X5",
+    "icon": "https://278250.com/public/uploads/default/yudEf3TQ8sm8HUH3.png",
+    "region": null
+  },
+  {
+    "group_id": 136,
+    "group_name": "天成彩",
+    "code": "TCGK3",
+    "name": "天成快三",
+    "type": "K3",
+    "icon": "https://278250.com/public/uploads/develop/Yqq2LVvolx3DBbZb.png",
+    "region": null
+  },
+  {
+    "group_id": 136,
+    "group_name": "天成彩",
+    "code": "TCG3D",
+    "name": "天成3D",
+    "type": "SSC",
+    "icon": "https://278250.com/public/uploads/develop/SdiARX4VqVeVtLsa.png",
+    "region": null
+  },
+  {
+    "group_id": 136,
+    "group_name": "天成彩",
+    "code": "TCG4D",
+    "name": "天成四星彩",
+    "type": "4D",
+    "icon": "https://278250.com/public/uploads/default/uRJ7wd872q3Xw98g.png",
+    "region": null
+  },
+  {
+    "group_id": 142,
+    "group_name": "PK10",
+    "code": "MOPK10",
+    "name": "澳门飞艇",
+    "type": "PK10",
+    "icon": "https://278250.com/public/uploads/default/fba1fiozq01u8lqz.jpeg",
+    "region": null
+  },
+  {
+    "group_id": 142,
+    "group_name": "PK10",
+    "code": "AOZPK10",
+    "name": "澳洲幸运10",
+    "type": "PK10",
+    "icon": "https://278250.com/public/uploads/default/wZJNu9T1UPAgWYUr.png",
+    "region": null
+  },
+  {
+    "group_id": 142,
+    "group_name": "PK10",
+    "code": "LASPK10",
+    "name": "新幸运飞艇",
+    "type": "PK10",
+    "icon": "https://278250.com/public/uploads/develop/zhPycfR3HLnr2ZuG.jpg",
+    "region": null
+  },
+  {
+    "group_id": 142,
+    "group_name": "PK10",
+    "code": "BCPK10",
+    "name": "加拿大卑斯赛车",
+    "type": "PK10",
+    "icon": "https://278250.com/public/uploads/default/bqpeK5dXBATVpYb4.png",
+    "region": null
+  },
+  {
+    "group_id": 142,
+    "group_name": "PK10",
+    "code": "FCPK10",
+    "name": "北京福彩赛车",
+    "type": "PK10",
+    "icon": "https://278250.com/public/uploads/default/91LXlItlYOPydeIP.png",
+    "region": null
+  },
+  {
+    "group_id": 142,
+    "group_name": "PK10",
+    "code": "GRPK10",
+    "name": "希腊赛车",
+    "type": "PK10",
+    "icon": "https://278250.com/public/uploads/default/c094IEElI4wf9KuL.png",
+    "region": null
+  },
+  {
+    "group_id": 142,
+    "group_name": "PK10",
+    "code": "NZLPK10",
+    "name": "新西兰赛车",
+    "type": "PK10",
+    "icon": "https://278250.com/public/uploads/default/aKahhDeZYmWiVjGY.png",
+    "region": null
+  },
+  {
+    "group_id": 142,
+    "group_name": "PK10",
+    "code": "SKPK10",
+    "name": "斯洛伐克赛车",
+    "type": "PK10",
+    "icon": "https://278250.com/public/uploads/default/NSoAhFBWqRW0XCZI.png",
+    "region": null
+  },
+  {
+    "group_id": 142,
+    "group_name": "PK10",
+    "code": "TWBPK10",
+    "name": "台湾宾果赛车",
+    "type": "PK10",
+    "icon": "https://278250.com/public/uploads/default/3itMi9hvsqTy6Nkk.png",
+    "region": null
+  },
+  {
+    "group_id": 142,
+    "group_name": "PK10",
+    "code": "WCPK10",
+    "name": "加拿大西部赛车",
+    "type": "PK10",
+    "icon": "https://278250.com/public/uploads/default/QicgNdgz7tuS1IhZ.png",
+    "region": null
+  },
+  {
+    "group_id": 116,
+    "group_name": "时时彩",
+    "code": "TXFFC",
+    "name": "腾讯分分彩",
+    "type": "SSC",
+    "icon": "https://278250.com/public/uploads/develop/c8k1tVg9ykxeVLed.png",
+    "region": null
+  },
+  {
+    "group_id": 116,
+    "group_name": "时时彩",
+    "code": "TX3FC",
+    "name": "腾讯3分彩",
+    "type": "SSC",
+    "icon": "https://278250.com/public/uploads/default/0qWD9FxeGc7RSoKv.png",
+    "region": null
+  },
+  {
+    "group_id": 116,
+    "group_name": "时时彩",
+    "code": "TX5FC",
+    "name": "腾讯5分彩",
+    "type": "SSC",
+    "icon": "https://278250.com/public/uploads/default/Taq5QwIHWEiu3UuT.png",
+    "region": null
+  },
+  {
+    "group_id": 116,
+    "group_name": "时时彩",
+    "code": "TX10FC",
+    "name": "腾讯10分彩",
+    "type": "SSC",
+    "icon": "https://278250.com/public/uploads/default/g5U5YCQTFEIikWVQ.png",
+    "region": null
+  },
+  {
+    "group_id": 116,
+    "group_name": "时时彩",
+    "code": "BCSSC",
+    "name": "加拿大卑斯彩",
+    "type": "SSC",
+    "icon": "https://278250.com/public/uploads/default/WPGwrB4RRByWCL2n.png",
+    "region": null
+  },
+  {
+    "group_id": 116,
+    "group_name": "时时彩",
+    "code": "WCSSC",
+    "name": "加拿大西部彩",
+    "type": "SSC",
+    "icon": "https://278250.com/public/uploads/default/nUKfBoX3XUDMOTNp.png",
+    "region": null
+  },
+  {
+    "group_id": 116,
+    "group_name": "时时彩",
+    "code": "CALK5",
+    "name": "加拿大幸运5",
+    "type": "SSC",
+    "icon": "https://278250.com/public/uploads/default/rIIeXFz4YP1ijyPk.png",
+    "region": null
+  },
+  {
+    "group_id": 116,
+    "group_name": "时时彩",
+    "code": "TWLK5",
+    "name": "台湾幸运5",
+    "type": "SSC",
+    "icon": "https://278250.com/public/uploads/default/xYiFV9otZMJMffzf.png",
+    "region": null
+  },
+  {
+    "group_id": 116,
+    "group_name": "时时彩",
+    "code": "ALNFFC",
+    "name": "阿里分分彩",
+    "type": "SSC",
+    "icon": "https://278250.com/public/uploads/develop/gUPK5jBwojYyB9Tc.png",
+    "region": null
+  },
+  {
+    "group_id": 116,
+    "group_name": "时时彩",
+    "code": "AOZSSC",
+    "name": "澳洲幸运5",
+    "type": "SSC",
+    "icon": "https://278250.com/public/uploads/default/FTrrDGeuh7VVYrHJ.png",
+    "region": null
+  },
+  {
+    "group_id": 116,
+    "group_name": "时时彩",
+    "code": "FCSSC",
+    "name": "北京福彩时时彩",
+    "type": "SSC",
+    "icon": "https://278250.com/public/uploads/default/sZzFKVzJQqgghQVR.png",
+    "region": null
+  },
+  {
+    "group_id": 116,
+    "group_name": "时时彩",
+    "code": "TWBSSC",
+    "name": "台湾宾果时时彩",
+    "type": "SSC",
+    "icon": "https://278250.com/public/uploads/default/1t2rfqlhNWKJWXXh.png",
+    "region": null
+  },
+  {
+    "group_id": 116,
+    "group_name": "时时彩",
+    "code": "SKSSC",
+    "name": "斯洛伐克时时彩",
+    "type": "SSC",
+    "icon": "https://278250.com/public/uploads/default/zkVTL5YjDj5NxiMg.png",
+    "region": null
+  },
+  {
+    "group_id": 116,
+    "group_name": "时时彩",
+    "code": "NZLSSC",
+    "name": "新西兰时时彩",
+    "type": "SSC",
+    "icon": "https://278250.com/public/uploads/default/PWf5gs9aEarcVJNf.png",
+    "region": null
+  },
+  {
+    "group_id": 116,
+    "group_name": "时时彩",
+    "code": "GRSSC",
+    "name": "希腊时时彩",
+    "type": "SSC",
+    "icon": "https://278250.com/public/uploads/default/rq2eHvgUHgzQdi6P.png",
+    "region": null
+  },
+  {
+    "group_id": 116,
+    "group_name": "时时彩",
+    "code": "HNFFC",
+    "name": "河内分分彩",
+    "type": "SSC",
+    "icon": "https://278250.com/public/uploads/default/bZ51CyaofDaJIcSk.png",
+    "region": null
+  },
+  {
+    "group_id": 116,
+    "group_name": "时时彩",
+    "code": "HN5FC",
+    "name": "河内五分彩",
+    "type": "SSC",
+    "icon": "https://278250.com/public/uploads/default/8F7a3z5MCgffokWw.png",
+    "region": null
+  },
+  {
+    "group_id": 116,
+    "group_name": "时时彩",
+    "code": "TJTXFFC",
+    "name": "奇趣腾讯彩",
+    "type": "SSC",
+    "icon": "https://278250.com/public/uploads/default/PninIUVE0nLC9MJU.png",
+    "region": null
+  },
+  {
+    "group_id": 116,
+    "group_name": "时时彩",
+    "code": "TJTX5FC",
+    "name": "奇趣腾讯5分彩",
+    "type": "SSC",
+    "icon": "https://278250.com/public/uploads/default/muXi2ZvgzveA4s3I.png",
+    "region": null
+  },
+  {
+    "group_id": 85,
+    "group_name": "PC蛋蛋",
+    "code": "CA28",
+    "name": "加拿大28",
+    "type": "PC28",
+    "icon": "https://278250.com/public/uploads/default/WuIYdcYl5YeLCtaW.png",
+    "region": null
+  },
+  {
+    "group_id": 85,
+    "group_name": "PC蛋蛋",
+    "code": "CAPK28",
+    "name": "加拿大PK28",
+    "type": "PC28",
+    "icon": "https://278250.com/public/uploads/default/wmHJahevIoY4vsxu.png",
+    "region": null
+  },
+  {
+    "group_id": 85,
+    "group_name": "PC蛋蛋",
+    "code": "TW28",
+    "name": "台湾28",
+    "type": "PC28",
+    "icon": "https://278250.com/public/uploads/default/uJ2M7rG7hxcDCWVB.png",
+    "region": null
+  },
+  {
+    "group_id": 85,
+    "group_name": "PC蛋蛋",
+    "code": "TWPK28",
+    "name": "台湾PK28",
+    "type": "PC28",
+    "icon": "https://278250.com/public/uploads/default/Zp9nkfloMrNA5u5r.png",
+    "region": null
+  },
+  {
+    "group_id": 85,
+    "group_name": "PC蛋蛋",
+    "code": "GR28",
+    "name": "希腊28",
+    "type": "PC28",
+    "icon": "https://278250.com/public/uploads/default/OTQmYCpU0KSufZg2.png",
+    "region": null
+  },
+  {
+    "group_id": 85,
+    "group_name": "PC蛋蛋",
+    "code": "GRPK28",
+    "name": "希腊PK28",
+    "type": "PC28",
+    "icon": "https://278250.com/public/uploads/default/EHBTMmStiyD1lcoc.png",
+    "region": null
+  },
+  {
+    "group_id": 85,
+    "group_name": "PC蛋蛋",
+    "code": "NZL28",
+    "name": "新西兰28",
+    "type": "PC28",
+    "icon": "https://278250.com/public/uploads/default/q7VeifmPZpwViHY6.png",
+    "region": null
+  },
+  {
+    "group_id": 85,
+    "group_name": "PC蛋蛋",
+    "code": "NZLPK28",
+    "name": "新西兰PK28",
+    "type": "PC28",
+    "icon": "https://278250.com/public/uploads/default/r4uksFrK4CsOvxee.png",
+    "region": null
+  },
+  {
+    "group_id": 85,
+    "group_name": "PC蛋蛋",
+    "code": "SK28",
+    "name": "斯洛伐克28",
+    "type": "PC28",
+    "icon": "https://278250.com/public/uploads/default/Nah6mMxpknXba31N.png",
+    "region": null
+  },
+  {
+    "group_id": 85,
+    "group_name": "PC蛋蛋",
+    "code": "SKPK28",
+    "name": "斯洛伐克PK28",
+    "type": "PC28",
+    "icon": "https://278250.com/public/uploads/default/W17UxJAyuy7Z7DMz.png",
+    "region": null
+  },
+  {
+    "group_id": 85,
+    "group_name": "PC蛋蛋",
+    "code": "TX28",
+    "name": "腾讯28",
+    "type": "PC28",
+    "icon": "https://278250.com/public/uploads/default/2Y4d50Z3Gt76di0P.png",
+    "region": null
+  },
+  {
+    "group_id": 85,
+    "group_name": "PC蛋蛋",
+    "code": "AOZ28",
+    "name": "澳洲幸运28",
+    "type": "PC28",
+    "icon": "https://278250.com/public/uploads/default/TpWlRIOyPcgUeMRT.png",
+    "region": null
+  },
+  {
+    "group_id": 85,
+    "group_name": "PC蛋蛋",
+    "code": "AOZPK28",
+    "name": "澳洲幸运PK28",
+    "type": "PC28",
+    "icon": "https://278250.com/public/uploads/default/40PrlFIv6wyn7XWB.png",
+    "region": null
+  },
+  {
+    "group_id": 78,
+    "group_name": "六合彩",
+    "code": "HK6",
+    "name": "香港⑥合彩",
+    "type": "LHC",
+    "icon": "https://278250.com/public/uploads/default/8kXakdSCBY3KrUrE.png",
+    "region": null
+  },
+  {
+    "group_id": 78,
+    "group_name": "六合彩",
+    "code": "TWLHC",
+    "name": "台湾大乐透",
+    "type": "LHC",
+    "icon": "https://278250.com/public/uploads/develop/l9K9xnWQP8ZaqKJX.png",
+    "region": null
+  },
+  {
+    "group_id": 78,
+    "group_name": "六合彩",
+    "code": "SGTOTOLHC",
+    "name": "新加坡多多",
+    "type": "LHC",
+    "icon": "https://278250.com/public/uploads/develop/obk7hLS5zch9flxh.png",
+    "region": null
+  },
+  {
+    "group_id": 78,
+    "group_name": "六合彩",
+    "code": "MOLHC",
+    "name": "澳门六合彩",
+    "type": "LHC",
+    "icon": "https://278250.com/public/uploads/develop/PdzV8gw6qcSWyT5G.png",
+    "region": null
+  },
+  {
+    "group_id": 78,
+    "group_name": "六合彩",
+    "code": "NMOLHC",
+    "name": "新澳门六合彩",
+    "type": "LHC",
+    "icon": "https://278250.com/public/uploads/default/o9wHaTBxfGIJzZHX.png",
+    "region": null
+  },
+  {
+    "group_id": 77,
+    "group_name": "低频彩",
+    "code": "FC3D",
+    "name": "福彩3D",
+    "type": "DPC",
+    "icon": "https://278250.com/public/uploads/default/rV8mj0r5nwJ1Q3P7.png",
+    "region": null
+  },
+  {
+    "group_id": 77,
+    "group_name": "低频彩",
+    "code": "TCP3P5",
+    "name": "排列五",
+    "type": "SSC",
+    "icon": "https://278250.com/public/uploads/default/C3wpZVgASAvI1ClI.png",
+    "region": null
+  },
+  {
+    "group_id": 77,
+    "group_name": "低频彩",
+    "code": "HN4D",
+    "name": "海南四星彩",
+    "type": "4D",
+    "icon": "https://278250.com/public/uploads/default/azDcJPqVfIi2GPdD.png",
+    "region": null
+  },
+  {
+    "group_id": 77,
+    "group_name": "低频彩",
+    "code": "QXC",
+    "name": "七星彩",
+    "type": "7D",
+    "icon": "https://278250.com/public/uploads/default/lKkQPOOvbKYEXPez.png",
+    "region": null
+  },
+  {
+    "group_id": 77,
+    "group_name": "低频彩",
+    "code": "CJDLT",
+    "name": "体彩大乐透",
+    "type": "LHC",
+    "icon": "https://278250.com/public/uploads/develop/HtaGCVSx3ocLPGDt.png",
+    "region": null
+  },
+  {
+    "group_id": 77,
+    "group_name": "低频彩",
+    "code": "FCSSQ",
+    "name": "福彩双色球",
+    "type": "LHC",
+    "icon": "https://278250.com/public/uploads/develop/IgO4o3MlWs1Lipmd.png",
+    "region": null
+  },
+  {
+    "group_id": 77,
+    "group_name": "低频彩",
+    "code": "SG4D",
+    "name": "新加坡万字票",
+    "type": "4D",
+    "icon": "https://278250.com/public/uploads/develop/RaiWX6PRBIVeLThz.png",
+    "region": null
+  },
+  {
+    "group_id": 77,
+    "group_name": "低频彩",
+    "code": "TW4D",
+    "name": "台湾四星彩",
+    "type": "4D",
+    "icon": "https://278250.com/public/uploads/develop/GNWfBUdmTZ5En8Mq.png",
+    "region": null
+  },
+  {
+    "group_id": 79,
+    "group_name": "极速彩",
+    "code": "JISUSSC",
+    "name": "极速时时彩",
+    "type": "SSC",
+    "icon": "https://278250.com/public/uploads/default/YoTSUGu8Iu2jXnzD.png",
+    "region": null
+  },
+  {
+    "group_id": 79,
+    "group_name": "极速彩",
+    "code": "JISUPK10",
+    "name": "极速赛车",
+    "type": "PK10",
+    "icon": "https://278250.com/public/uploads/default/Ts2gyyjqhOKT1gyB.png",
+    "region": null
+  },
+  {
+    "group_id": 79,
+    "group_name": "极速彩",
+    "code": "JISUGPK10",
+    "name": "极速飞艇",
+    "type": "PK10",
+    "icon": "https://278250.com/public/uploads/default/hrLA0QCKX1MluGUC.png",
+    "region": null
+  },
+  {
+    "group_id": 79,
+    "group_name": "极速彩",
+    "code": "JISUK3",
+    "name": "极速快三",
+    "type": "K3",
+    "icon": "https://278250.com/public/uploads/default/qd1JpZJVLA8DrMWi.png",
+    "region": null
+  },
+  {
+    "group_id": 79,
+    "group_name": "极速彩",
+    "code": "JISU11X5",
+    "name": "极速11选5",
+    "type": "11X5",
+    "icon": "https://278250.com/public/uploads/default/VjswBV63PNytd7TV.png",
+    "region": null
+  },
+  {
+    "group_id": 79,
+    "group_name": "极速彩",
+    "code": "JISU28",
+    "name": "极速28",
+    "type": "PC28",
+    "icon": "https://278250.com/public/uploads/default/pH4m5gi7wOcMuRD6.png",
+    "region": null
+  },
+  {
+    "group_id": 79,
+    "group_name": "极速彩",
+    "code": "JISULHC",
+    "name": "极速六合彩",
+    "type": "LHC",
+    "icon": "https://278250.com/public/uploads/default/wa4sIQh86qor16Zx.png",
+    "region": null
+  },
+  {
+    "group_id": 145,
+    "group_name": "快乐8",
+    "code": "FCKL8",
+    "name": "福彩快乐8",
+    "type": "KENO",
+    "icon": "https://278250.com/public/uploads/default/E4LDERCwOtQVHOPA.png",
+    "region": null
+  },
+  {
+    "group_id": 145,
+    "group_name": "快乐8",
+    "code": "BCLC",
+    "name": "加拿大基诺",
+    "type": "KENO",
+    "icon": "https://278250.com/public/uploads/default/63xrvjg8BLPC9WTj.png",
+    "region": null
+  },
+  {
+    "group_id": 145,
+    "group_name": "快乐8",
+    "code": "WCLC",
+    "name": "加拿大西部基诺",
+    "type": "KENO",
+    "icon": "https://278250.com/public/uploads/default/xduYymtk4AuwnnYo.png",
+    "region": null
+  },
+  {
+    "group_id": 145,
+    "group_name": "快乐8",
+    "code": "TCGKENO",
+    "name": "天成快乐8",
+    "type": "KENO",
+    "icon": "https://278250.com/public/uploads/default/TFxRbzrQJknlNZrQ.png",
+    "region": null
+  },
+  {
+    "group_id": 145,
+    "group_name": "快乐8",
+    "code": "TWBINGO",
+    "name": "台湾宾果",
+    "type": "KENO",
+    "icon": "https://278250.com/public/uploads/default/xFsrzQRTLMznhL2u.png",
+    "region": null
+  },
+  {
+    "group_id": 145,
+    "group_name": "快乐8",
+    "code": "GRKENO",
+    "name": "希腊基诺",
+    "type": "KENO",
+    "icon": "https://278250.com/public/uploads/default/7p1hAeCJGOvOFRGf.png",
+    "region": null
+  },
+  {
+    "group_id": 145,
+    "group_name": "快乐8",
+    "code": "NZLKENO",
+    "name": "新西兰基诺",
+    "type": "KENO",
+    "icon": "https://278250.com/public/uploads/default/QOJ7oViNO1hPG4Wy.png",
+    "region": null
+  },
+  {
+    "group_id": 145,
+    "group_name": "快乐8",
+    "code": "SKKENO",
+    "name": "斯洛伐克基诺",
+    "type": "KENO",
+    "icon": "https://278250.com/public/uploads/default/xTyO0mJCyNWRaYKe.png",
+    "region": null
+  },
+  {
+    "group_id": 140,
+    "group_name": "Hi彩",
+    "code": "HELFFC",
+    "name": "Hi分分彩",
+    "type": "SSC",
+    "icon": "https://278250.com/public/uploads/default/WGGogBkG2dEpzX3M.png",
+    "region": null
+  },
+  {
+    "group_id": 140,
+    "group_name": "Hi彩",
+    "code": "HELSSC",
+    "name": "Hi时时彩",
+    "type": "SSC",
+    "icon": "https://278250.com/public/uploads/default/HZGLAPIWhdBM2Djp.png",
+    "region": null
+  },
+  {
+    "group_id": 140,
+    "group_name": "Hi彩",
+    "code": "HELWFC",
+    "name": "Hi1.5分彩",
+    "type": "SSC",
+    "icon": "https://278250.com/public/uploads/default/GKP8mPQP1TryRkqK.png",
+    "region": null
+  },
+  {
+    "group_id": 140,
+    "group_name": "Hi彩",
+    "code": "HEL10SSC",
+    "name": "Hi10分时时彩",
+    "type": "SSC",
+    "icon": "https://278250.com/public/uploads/default/vdaNUy3tB2I5qDBr.png",
+    "region": null
+  },
+  {
+    "group_id": 140,
+    "group_name": "Hi彩",
+    "code": "HEL5PK10",
+    "name": "Hi5分PK10",
+    "type": "PK10",
+    "icon": "https://278250.com/public/uploads/default/piqCaUC0hpR7d89S.png",
+    "region": null
+  },
+  {
+    "group_id": 140,
+    "group_name": "Hi彩",
+    "code": "HELPK10",
+    "name": "Hi极速PK10",
+    "type": "PK10",
+    "icon": "https://278250.com/public/uploads/default/MtuqeYO1dgiO3qPM.png",
+    "region": null
+  },
+  {
+    "group_id": 140,
+    "group_name": "Hi彩",
+    "code": "HELGSPK10",
+    "name": "Hi极速幸运飞艇",
+    "type": "PK10",
+    "icon": "https://278250.com/public/uploads/default/hYNkQa3GwPoMSQGY.png",
+    "region": null
+  },
+  {
+    "group_id": 140,
+    "group_name": "Hi彩",
+    "code": "HEL11X5",
+    "name": "Hi11选5",
+    "type": "11X5",
+    "icon": "https://278250.com/public/uploads/default/04YGbaJB82d5XiIj.png",
+    "region": null
+  },
+  {
+    "group_id": 140,
+    "group_name": "Hi彩",
+    "code": "HEL1011X5",
+    "name": "Hi10分11选5",
+    "type": "11X5",
+    "icon": "https://278250.com/public/uploads/default/KNouBmk20HfUet4X.png",
+    "region": null
+  },
+  {
+    "group_id": 140,
+    "group_name": "Hi彩",
+    "code": "HELGS11X5",
+    "name": "Hi极速11选5",
+    "type": "11X5",
+    "icon": "https://278250.com/public/uploads/default/IE6OUPUOjzHvb39S.png",
+    "region": null
+  },
+  {
+    "group_id": 140,
+    "group_name": "Hi彩",
+    "code": "HEL10K3",
+    "name": "Hi10分快3",
+    "type": "K3",
+    "icon": "https://278250.com/public/uploads/default/HMZlMhg7wgLjvKOn.png",
+    "region": null
+  },
+  {
+    "group_id": 140,
+    "group_name": "Hi彩",
+    "code": "HELGSK3",
+    "name": "Hi极速快3",
+    "type": "K3",
+    "icon": "https://278250.com/public/uploads/default/BRP4po09K5UVEwbb.png",
+    "region": null
+  },
+  {
+    "group_id": 140,
+    "group_name": "Hi彩",
+    "code": "HELLHC",
+    "name": "Hi六合彩",
+    "type": "LHC",
+    "icon": "https://278250.com/public/uploads/default/GvKhkbIxcqZvjcN3.png",
+    "region": null
+  },
+  {
+    "group_id": 140,
+    "group_name": "Hi彩",
+    "code": "HEL3D",
+    "name": "Hi极速3D",
+    "type": "SSC",
+    "icon": "https://278250.com/public/uploads/default/GymKCBO7iIORAO40.png",
+    "region": null
+  }
+]

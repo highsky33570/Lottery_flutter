@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <title>{{ title }} · 一起开奖后台</title>
+  <link rel="stylesheet" href="/static/admin.css"/>
+</head>
+<body>
+<div class="layout">
+  <aside class="sidebar">
+    <div class="brand">一起<span>开奖</span></div>
+    <div class="hint">管理后台 · 数据 / 爬取</div>
+    <nav class="nav">
+      <a href="/admin/" class="{{ 'active' if section=='dashboard' else '' }}">总览</a>
+      <a href="/admin/games" class="{{ 'active' if section=='games' else '' }}">彩种 / 分组</a>
+      <a href="/admin/draws" class="{{ 'active' if section=='draws' else '' }}">开奖结果</a>
+      <a href="/admin/history" class="{{ 'active' if section=='history' else '' }}">历史开奖</a>
+      <a href="/admin/news" class="{{ 'active' if section=='news' else '' }}">资讯</a>
+      <a href="/admin/rules" class="{{ 'active' if section=='rules' else '' }}">玩法规则</a>
+      <a href="/admin/modules" class="{{ 'active' if section=='modules' else '' }}">功能模块</a>
+      <a href="/admin/experts" class="{{ 'active' if section=='experts' else '' }}">专家内容</a>
+      <a href="/admin/lives" class="{{ 'active' if section=='lives' else '' }}">选号直播</a>
+      <a href="/admin/scrape" class="{{ 'active' if section=='scrape' else '' }}">爬取 / 定时</a>
+      <a href="/api/health" target="_blank">公共 API</a>
+      <a href="/admin/logout">退出登录</a>
+    </nav>
+  </aside>
+  <main class="main">
+    <div class="topbar">
+      <h1>{{ title }}</h1>
+      <div class="muted">管理后台</div>
+    </div>
+    {% if flash %}<div class="flash">{{ flash }}</div>{% endif %}
+    {% block content %}{% endblock %}
+  </main>
+</div>
+</body>
+</html>

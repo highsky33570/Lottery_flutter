@@ -1,0 +1,169 @@
+{
+  "code": "SK28",
+  "collected_at": "2026-11-21T01:36:20.569059+00:00",
+  "response": {
+    "success": true,
+    "data": [
+      {
+        "series": null,
+        "content": [
+          {
+            "numbers": [
+              "13",
+              "12",
+              "17",
+              "14",
+              "6"
+            ],
+            "isOdd": false,
+            "isBig": false
+          }
+        ]
+      },
+      {
+        "series": "20261121-078",
+        "content": [
+          {
+            "numbers": [
+              "15",
+              "13",
+              "12",
+              "18",
+              "20"
+            ],
+            "isOdd": false,
+            "isBig": true
+          }
+        ]
+      },
+      {
+        "series": "20261121-077",
+        "content": [
+          {
+            "numbers": [
+              "15",
+              "12",
+              "17",
+              "14",
+              "20"
+            ],
+            "isOdd": false,
+            "isBig": true
+          }
+        ]
+      },
+      {
+        "series": "20261121-076",
+        "content": [
+          {
+            "numbers": [
+              "15",
+              "12",
+              "13",
+              "14",
+              "20"
+            ],
+            "isOdd": false,
+            "isBig": true
+          }
+        ]
+      },
+      {
+        "series": "20261121-075",
+        "content": [
+          {
+            "numbers": [
+              "15",
+              "13",
+              "12",
+              "18",
+              "14"
+            ],
+            "isOdd": false,
+            "isBig": true
+          }
+        ]
+      },
+      {
+        "series": "20261121-074",
+        "content": [
+          {
+            "numbers": [
+              "15",
+              "12",
+              "13",
+              "6",
+              "18"
+            ],
+            "isOdd": false,
+            "isBig": false
+          }
+        ]
+      },
+      {
+        "series": "20261121-073",
+        "content": [
+          {
+            "numbers": [
+              "15",
+              "12",
+              "13",
+              "19",
+              "6"
+            ],
+            "isOdd": true,
+            "isBig": false
+          }
+        ]
+      },
+      {
+        "series": "20261121-072",
+        "content": [
+          {
+            "numbers": [
+              "15",
+              "12",
+              "17",
+              "8",
+              "19"
+            ],
+            "isOdd": true,
+            "isBig": true
+          }
+        ]
+      },
+      {
+        "series": "20261121-071",
+        "content": [
+          {
+            "numbers": [
+              "15",
+              "12",
+              "13",
+              "6",
+              "8"
+            ],
+            "isOdd": false,
+            "isBig": false
+          }
+        ]
+      },
+      {
+        "series": "20261121-070",
+        "content": [
+          {
+            "numbers": [
+              "15",
+              "12",
+              "17",
+              "8",
+              "19"
+            ],
+            "isOdd": true,
+            "isBig": true
+          }
+        ]
+      }
+    ]
+  }
+}

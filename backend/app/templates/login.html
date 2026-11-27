@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <title>登录 · 一起开奖后台</title>
+  <link rel="stylesheet" href="/static/admin.css"/>
+  <style>
+    body.login-page {
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background: #f0f0f0;
+      padding: 24px;
+    }
+    .login-card {
+      width: 100%;
+      max-width: 380px;
+      background: #fff;
+      border: 1px solid #e8e8e8;
+      border-radius: 4px;
+      padding: 28px 28px 24px;
+    }
+    .login-card h1 {
+      margin: 0 0 6px;
+      font-size: 22px;
+      font-weight: 700;
+      letter-spacing: 0.02em;
+    }
+    .login-card h1 span { color: var(--primary); }
+    .login-card .sub {
+      margin: 0 0 22px;
+      color: var(--muted);
+      font-size: 13px;
+    }
+    .login-card label {
+      display: block;
+      font-size: 13px;
+      margin: 0 0 6px;
+      color: #444;
+    }
+    .login-card .field { margin-bottom: 14px; }
+    .login-card input[type="text"],
+    .login-card input[type="password"] {
+      width: 100%;
+      border: 1px solid #ddd;
+      border-radius: 4px;
+      padding: 10px 12px;
+      font-size: 14px;
+      outline: none;
+    }
+    .login-card input:focus { border-color: var(--primary); }
+    .login-card .btn {
+      width: 100%;
+      margin-top: 8px;
+      border: 0;
+      border-radius: 4px;
+      background: var(--primary);
+      color: #fff;
+      font-size: 15px;
+      font-weight: 600;
+      padding: 11px 14px;
+      cursor: pointer;
+    }
+    .login-card .btn:hover { background: var(--primary-dark); }
+    .login-error {
+      background: #fff1f0;
+      border: 1px solid #ffccc7;
+      color: #a8071a;
+      font-size: 13px;
+      padding: 8px 10px;
+      border-radius: 4px;
+      margin-bottom: 14px;
+    }
+  </style>
+</head>
+<body class="login-page">
+  <form class="login-card" method="post" action="/admin/login" autocomplete="on">
+    <h1>一起<span>开奖</span></h1>
+    <p class="sub">管理后台登录</p>
+    {% if error %}
+      <div class="login-error">{{ error }}</div>
+    {% endif %}
+    <input type="hidden" name="next" value="{{ next or '/admin/' }}"/>
+    <div class="field">
+      <label for="username">用户名</label>
+      <input id="username" name="username" type="text" required autofocus value="{{ username or '' }}"/>
+    </div>
+    <div class="field">
+      <label for="password">密码</label>
+      <input id="password" name="password" type="password" required/>
+    </div>
+    <button class="btn" type="submit">登录</button>
+  </form>
+</body>
+</html>

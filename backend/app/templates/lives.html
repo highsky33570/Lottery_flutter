@@ -1,0 +1,52 @@
+{% extends "base.html" %}
+{% block content %}
+<div class="panel">
+  <form method="post" action="/admin/lives/add" class="form-grid">
+    <div><label>标题</label><input name="title" required/></div>
+    <div><label>主持人</label><input name="host"/></div>
+    <div>
+      <label>状态</label>
+      <select name="status">
+        <option value="upcoming">即将开始</option>
+        <option value="live">直播中</option>
+        <option value="ended">已结束</option>
+      </select>
+    </div>
+    <div><label>关联彩种</label><input name="game_code" placeholder="FCSSQ"/></div>
+    <div style="grid-column:1/-1"><label>链接（可选）</label><input name="url" placeholder="https://..."/></div>
+    <div style="align-self:end"><button class="btn" type="submit">新增场次</button></div>
+  </form>
+</div>
+<div class="panel">
+  <table>
+    <thead><tr><th>标题</th><th>主持</th><th>状态</th><th>彩种</th><th>发布</th><th></th></tr></thead>
+    <tbody>
+    {% for L in lives %}
+      <tr>
+        <td colspan="6" style="padding:0;border:none">
+          <form method="post" action="/admin/lives/{{ L.id }}" class="row" style="padding:10px;gap:8px;flex-wrap:wrap;align-items:center">
+            <input name="title" value="{{ L.title }}" style="min-width:160px;flex:1"/>
+            <input name="host" value="{{ L.host }}" placeholder="主持" style="width:100px"/>
+            <select name="status">
+              <option value="upcoming" {% if L.status=='upcoming' %}selected{% endif %}>即将</option>
+              <option value="live" {% if L.status=='live' %}selected{% endif %}>直播中</option>
+              <option value="ended" {% if L.status=='ended' %}selected{% endif %}>结束</option>
+            </select>
+            <input name="game_code" value="{{ L.game_code or '' }}" placeholder="彩种" style="width:90px"/>
+            <input name="url" value="{{ L.url or '' }}" placeholder="链接" style="min-width:140px;flex:1"/>
+            <select name="published">
+              <option value="1" {% if L.published %}selected{% endif %}>发布</option>
+              <option value="0" {% if not L.published %}selected{% endif %}>隐藏</option>
+            </select>
+            <button class="btn secondary" type="submit">保存</button>
+          </form>
+          <form method="post" action="/admin/lives/{{ L.id }}/delete" onsubmit="return confirm('删除?')" style="padding:0 10px 10px">
+            <button class="btn ghost" type="submit">删</button>
+          </form>
+        </td>
+      </tr>
+    {% endfor %}
+    </tbody>
+  </table>
+</div>
+{% endblock %}

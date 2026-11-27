@@ -1,0 +1,10 @@
+{
+  "code": "TCG4D",
+  "collected_at": "2026-11-18T22:35:31.179600+00:00",
+  "response": {
+    "success": true,
+    "data": {
+      "live_url": ""
+    }
+  }
+}

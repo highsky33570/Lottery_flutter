@@ -1,0 +1,25 @@
+{% extends "base.html" %}
+{% block content %}
+<div class="panel">
+  <form method="get" class="row">
+    <select name="code" style="max-width:240px">
+      {% for g in games %}
+      <option value="{{ g.code }}" {% if code==g.code %}selected{% endif %}>{{ g.short_name or g.name }}</option>
+      {% endfor %}
+    </select>
+    <button class="btn" type="submit">编辑规则</button>
+  </form>
+</div>
+{% if code %}
+<div class="panel">
+  <form method="post">
+    <input type="hidden" name="code" value="{{ code }}"/>
+    <div class="form-grid">
+      <div style="grid-column:1/-1"><label>标题</label><input name="title" value="{{ rule.title if rule else (code + '玩法规则') }}"/></div>
+      <div style="grid-column:1/-1"><label>正文</label><textarea name="body" rows="14">{{ rule.body if rule else '' }}</textarea></div>
+    </div>
+    <div class="row" style="margin-top:12px"><button class="btn" type="submit">保存规则</button></div>
+  </form>
+</div>
+{% endif %}
+{% endblock %}

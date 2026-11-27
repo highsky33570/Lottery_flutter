@@ -1,0 +1,169 @@
+{
+  "code": "NZL28",
+  "collected_at": "2026-11-18T22:35:55.912157+00:00",
+  "response": {
+    "success": true,
+    "data": [
+      {
+        "series": null,
+        "content": [
+          {
+            "numbers": [
+              "15",
+              "12",
+              "24",
+              "14",
+              "11"
+            ],
+            "isOdd": false,
+            "isBig": true
+          }
+        ]
+      },
+      {
+        "series": "28007",
+        "content": [
+          {
+            "numbers": [
+              "15",
+              "12",
+              "24",
+              "14",
+              "11"
+            ],
+            "isOdd": false,
+            "isBig": true
+          }
+        ]
+      },
+      {
+        "series": "28006",
+        "content": [
+          {
+            "numbers": [
+              "15",
+              "12",
+              "24",
+              "14",
+              "11"
+            ],
+            "isOdd": false,
+            "isBig": true
+          }
+        ]
+      },
+      {
+        "series": "28005",
+        "content": [
+          {
+            "numbers": [
+              "15",
+              "12",
+              "24",
+              "11",
+              "7"
+            ],
+            "isOdd": true,
+            "isBig": false
+          }
+        ]
+      },
+      {
+        "series": "28004",
+        "content": [
+          {
+            "numbers": [
+              "15",
+              "12",
+              "24",
+              "14",
+              "11"
+            ],
+            "isOdd": false,
+            "isBig": true
+          }
+        ]
+      },
+      {
+        "series": "28003",
+        "content": [
+          {
+            "numbers": [
+              "15",
+              "24",
+              "19",
+              "7",
+              "11"
+            ],
+            "isOdd": true,
+            "isBig": true
+          }
+        ]
+      },
+      {
+        "series": "28002",
+        "content": [
+          {
+            "numbers": [
+              "15",
+              "24",
+              "12",
+              "13",
+              "11"
+            ],
+            "isOdd": true,
+            "isBig": false
+          }
+        ]
+      },
+      {
+        "series": "28001",
+        "content": [
+          {
+            "numbers": [
+              "15",
+              "24",
+              "12",
+              "11",
+              "7"
+            ],
+            "isOdd": true,
+            "isBig": false
+          }
+        ]
+      },
+      {
+        "series": "28000",
+        "content": [
+          {
+            "numbers": [
+              "24",
+              "12",
+              "19",
+              "11",
+              "18"
+            ],
+            "isOdd": false,
+            "isBig": true
+          }
+        ]
+      },
+      {
+        "series": "27999",
+        "content": [
+          {
+            "numbers": [
+              "15",
+              "24",
+              "12",
+              "7",
+              "13"
+            ],
+            "isOdd": true,
+            "isBig": false
+          }
+        ]
+      }
+    ]
+  }
+}

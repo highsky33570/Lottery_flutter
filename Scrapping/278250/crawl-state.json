@@ -1,0 +1,1041 @@
+{
+  "started_at": "2026-11-18T05:46:37.642226+00:00",
+  "completed_site": [
+    "aboutUs",
+    "adv",
+    "business",
+    "cs",
+    "hot",
+    "indexTrend",
+    "marquee",
+    "settings"
+  ],
+  "completed_draw_pages": {
+    "YGSSC": 175,
+    "YGPK10": 175,
+    "YG11X5": 176,
+    "YGK3": 176,
+    "YG28": 176,
+    "BABTBFFC": 352,
+    "BABTB3FC": 118,
+    "BABTB5FC": 71,
+    "TCT5FC": 68,
+    "TCFFC": 337,
+    "TCS5FC": 68,
+    "TCSPK10": 225,
+    "TCJPK10": 68,
+    "TC11X5": 169,
+    "TCSK3": 450,
+    "TCBK3": 68,
+    "TCL28": 68,
+    "TCS28": 68,
+    "TCSLHC": 68,
+    "TCMKLSF": 225,
+    "TCG1FPK10": 353,
+    "TCGPK10": 71,
+    "TCGFFC": 353,
+    "TCGSSC": 71,
+    "TCGWFC": 235,
+    "TCGLHC": 353,
+    "TCG28": 353,
+    "TCG11X5": 71,
+    "TCGK3": 353,
+    "TCG3D": 353,
+    "TCG4D": 71,
+    "MOPK10": 71,
+    "AOZPK10": 71,
+    "LASPK10": 44,
+    "BCPK10": 97,
+    "FCPK10": 1,
+    "GRPK10": 70,
+    "NZLPK10": 1,
+    "SKPK10": 176,
+    "TWBPK10": 50,
+    "WCPK10": 64,
+    "TXFFC": 353,
+    "TX3FC": 118,
+    "TX5FC": 71,
+    "TX10FC": 36,
+    "BCSSC": 97,
+    "WCSSC": 64,
+    "CALK5": 97,
+    "TWLK5": 50,
+    "ALNFFC": 354,
+    "AOZSSC": 71,
+    "FCSSC": 1,
+    "TWBSSC": 50,
+    "SKSSC": 176,
+    "NZLSSC": 1,
+    "GRSSC": 70,
+    "HNFFC": 354,
+    "HN5FC": 71,
+    "TJTXFFC": 354,
+    "TJTX5FC": 71,
+    "CA28": 98,
+    "CAPK28": 98,
+    "TW28": 50,
+    "TWPK28": 50,
+    "GR28": 70,
+    "GRPK28": 70,
+    "NZL28": 1,
+    "NZLPK28": 1,
+    "SK28": 176,
+    "SKPK28": 176,
+    "TX28": 354,
+    "AOZ28": 71,
+    "AOZPK28": 71,
+    "HK6": 1,
+    "TWLHC": 1,
+    "SGTOTOLHC": 1,
+    "MOLHC": 1,
+    "NMOLHC": 1,
+    "FC3D": 1,
+    "TCP3P5": 1,
+    "HN4D": 1,
+    "QXC": 1,
+    "CJDLT": 1,
+    "FCSSQ": 1,
+    "SG4D": 1,
+    "TW4D": 1,
+    "JISUSSC": 283,
+    "JISUPK10": 284,
+    "JISUGPK10": 284,
+    "JISUK3": 284,
+    "JISU11X5": 284,
+    "JISU28": 284,
+    "JISULHC": 71,
+    "FCKL8": 1,
+    "BCLC": 98,
+    "WCLC": 65,
+    "TCGKENO": 355,
+    "TWBINGO": 50,
+    "GRKENO": 70,
+    "NZLKENO": 1,
+    "SKKENO": 177,
+    "HELFFC": 340,
+    "HELSSC": 68,
+    "HELWFC": 227,
+    "HEL10SSC": 34,
+    "HEL5PK10": 68,
+    "HELPK10": 340,
+    "HELGSPK10": 340,
+    "HEL11X5": 68,
+    "HEL1011X5": 34,
+    "HELGS11X5": 340,
+    "HEL10K3": 34,
+    "HELGSK3": 340,
+    "HELLHC": 68,
+    "HEL3D": 340
+  },
+  "draw_totals": {
+    "YGSSC": {
+      "total": 34976,
+      "totalPage": 175
+    },
+    "YGPK10": {
+      "total": 34979,
+      "totalPage": 175
+    },
+    "YG11X5": {
+      "total": 35116,
+      "totalPage": 176
+    },
+    "YGK3": {
+      "total": 35120,
+      "totalPage": 176
+    },
+    "YG28": {
+      "total": 35123,
+      "totalPage": 176
+    },
+    "BABTBFFC": {
+      "total": 70272,
+      "totalPage": 352
+    },
+    "BABTB3FC": {
+      "total": 23425,
+      "totalPage": 118
+    },
+    "BABTB5FC": {
+      "total": 14055,
+      "totalPage": 71
+    },
+    "TCT5FC": {
+      "total": 13468,
+      "totalPage": 68
+    },
+    "TCFFC": {
+      "total": 67365,
+      "totalPage": 337
+    },
+    "TCS5FC": {
+      "total": 13474,
+      "totalPage": 68
+    },
+    "TCSPK10": {
+      "total": 44918,
+      "totalPage": 225
+    },
+    "TCJPK10": {
+      "total": 13416,
+      "totalPage": 68
+    },
+    "TC11X5": {
+      "total": 33693,
+      "totalPage": 169
+    },
+    "TCSK3": {
+      "total": 89894,
+      "totalPage": 450
+    },
+    "TCBK3": {
+      "total": 13425,
+      "totalPage": 68
+    },
+    "TCL28": {
+      "total": 13425,
+      "totalPage": 68
+    },
+    "TCS28": {
+      "total": 13485,
+      "totalPage": 68
+    },
+    "TCSLHC": {
+      "total": 13426,
+      "totalPage": 68
+    },
+    "TCMKLSF": {
+      "total": 44959,
+      "totalPage": 225
+    },
+    "TCG1FPK10": {
+      "total": 70403,
+      "totalPage": 353
+    },
+    "TCGPK10": {
+      "total": 14082,
+      "totalPage": 71
+    },
+    "TCGFFC": {
+      "total": 70433,
+      "totalPage": 353
+    },
+    "TCGSSC": {
+      "total": 14087,
+      "totalPage": 71
+    },
+    "TCGWFC": {
+      "total": 46966,
+      "totalPage": 235
+    },
+    "TCGLHC": {
+      "total": 70473,
+      "totalPage": 353
+    },
+    "TCG28": {
+      "total": 70497,
+      "totalPage": 353
+    },
+    "TCG11X5": {
+      "total": 14100,
+      "totalPage": 71
+    },
+    "TCGK3": {
+      "total": 70521,
+      "totalPage": 353
+    },
+    "TCG3D": {
+      "total": 70545,
+      "totalPage": 353
+    },
+    "TCG4D": {
+      "total": 14110,
+      "totalPage": 71
+    },
+    "MOPK10": {
+      "total": 14110,
+      "totalPage": 71
+    },
+    "AOZPK10": {
+      "total": 14128,
+      "totalPage": 71
+    },
+    "LASPK10": {
+      "total": 8769,
+      "totalPage": 44
+    },
+    "BCPK10": {
+      "total": 19370,
+      "totalPage": 97
+    },
+    "FCPK10": {
+      "total": 45,
+      "totalPage": 1
+    },
+    "GRPK10": {
+      "total": 13944,
+      "totalPage": 70
+    },
+    "NZLPK10": {
+      "total": 200,
+      "totalPage": 1
+    },
+    "SKPK10": {
+      "total": 35106,
+      "totalPage": 176
+    },
+    "TWBPK10": {
+      "total": 9947,
+      "totalPage": 50
+    },
+    "WCPK10": {
+      "total": 12789,
+      "totalPage": 64
+    },
+    "TXFFC": {
+      "total": 70596,
+      "totalPage": 353
+    },
+    "TX3FC": {
+      "total": 23533,
+      "totalPage": 118
+    },
+    "TX5FC": {
+      "total": 14120,
+      "totalPage": 71
+    },
+    "TX10FC": {
+      "total": 7060,
+      "totalPage": 36
+    },
+    "BCSSC": {
+      "total": 19386,
+      "totalPage": 97
+    },
+    "WCSSC": {
+      "total": 12796,
+      "totalPage": 64
+    },
+    "CALK5": {
+      "total": 19385,
+      "totalPage": 97
+    },
+    "TWLK5": {
+      "total": 9947,
+      "totalPage": 50
+    },
+    "ALNFFC": {
+      "total": 70630,
+      "totalPage": 354
+    },
+    "AOZSSC": {
+      "total": 14142,
+      "totalPage": 71
+    },
+    "FCSSC": {
+      "total": 45,
+      "totalPage": 1
+    },
+    "TWBSSC": {
+      "total": 9947,
+      "totalPage": 50
+    },
+    "SKSSC": {
+      "total": 35142,
+      "totalPage": 176
+    },
+    "NZLSSC": {
+      "total": 200,
+      "totalPage": 1
+    },
+    "GRSSC": {
+      "total": 13961,
+      "totalPage": 70
+    },
+    "HNFFC": {
+      "total": 70664,
+      "totalPage": 354
+    },
+    "HN5FC": {
+      "total": 14133,
+      "totalPage": 71
+    },
+    "TJTXFFC": {
+      "total": 70681,
+      "totalPage": 354
+    },
+    "TJTX5FC": {
+      "total": 14137,
+      "totalPage": 71
+    },
+    "CA28": {
+      "total": 19408,
+      "totalPage": 98
+    },
+    "CAPK28": {
+      "total": 19409,
+      "totalPage": 98
+    },
+    "TW28": {
+      "total": 9947,
+      "totalPage": 50
+    },
+    "TWPK28": {
+      "total": 9947,
+      "totalPage": 50
+    },
+    "GR28": {
+      "total": 13971,
+      "totalPage": 70
+    },
+    "GRPK28": {
+      "total": 13969,
+      "totalPage": 70
+    },
+    "NZL28": {
+      "total": 200,
+      "totalPage": 1
+    },
+    "NZLPK28": {
+      "total": 200,
+      "totalPage": 1
+    },
+    "SK28": {
+      "total": 35171,
+      "totalPage": 176
+    },
+    "SKPK28": {
+      "total": 35174,
+      "totalPage": 176
+    },
+    "TX28": {
+      "total": 70724,
+      "totalPage": 354
+    },
+    "AOZ28": {
+      "total": 14162,
+      "totalPage": 71
+    },
+    "AOZPK28": {
+      "total": 14163,
+      "totalPage": 71
+    },
+    "HK6": {
+      "total": 18,
+      "totalPage": 1
+    },
+    "TWLHC": {
+      "total": 14,
+      "totalPage": 1
+    },
+    "SGTOTOLHC": {
+      "total": 14,
+      "totalPage": 1
+    },
+    "MOLHC": {
+      "total": 49,
+      "totalPage": 1
+    },
+    "NMOLHC": {
+      "total": 49,
+      "totalPage": 1
+    },
+    "FC3D": {
+      "total": 45,
+      "totalPage": 1
+    },
+    "TCP3P5": {
+      "total": 45,
+      "totalPage": 1
+    },
+    "HN4D": {
+      "total": 19,
+      "totalPage": 1
+    },
+    "QXC": {
+      "total": 19,
+      "totalPage": 1
+    },
+    "CJDLT": {
+      "total": 20,
+      "totalPage": 1
+    },
+    "FCSSQ": {
+      "total": 19,
+      "totalPage": 1
+    },
+    "SG4D": {
+      "total": 21,
+      "totalPage": 1
+    },
+    "TW4D": {
+      "total": 42,
+      "totalPage": 1
+    },
+    "JISUSSC": {
+      "total": 56592,
+      "totalPage": 283
+    },
+    "JISUPK10": {
+      "total": 56602,
+      "totalPage": 284
+    },
+    "JISUGPK10": {
+      "total": 56611,
+      "totalPage": 284
+    },
+    "JISUK3": {
+      "total": 56620,
+      "totalPage": 284
+    },
+    "JISU11X5": {
+      "total": 56631,
+      "totalPage": 284
+    },
+    "JISU28": {
+      "total": 56641,
+      "totalPage": 284
+    },
+    "JISULHC": {
+      "total": 14160,
+      "totalPage": 71
+    },
+    "FCKL8": {
+      "total": 45,
+      "totalPage": 1
+    },
+    "BCLC": {
+      "total": 19442,
+      "totalPage": 98
+    },
+    "WCLC": {
+      "total": 12836,
+      "totalPage": 65
+    },
+    "TCGKENO": {
+      "total": 70825,
+      "totalPage": 355
+    },
+    "TWBINGO": {
+      "total": 9947,
+      "totalPage": 50
+    },
+    "GRKENO": {
+      "total": 13998,
+      "totalPage": 70
+    },
+    "NZLKENO": {
+      "total": 200,
+      "totalPage": 1
+    },
+    "SKKENO": {
+      "total": 35237,
+      "totalPage": 177
+    },
+    "HELFFC": {
+      "total": 67910,
+      "totalPage": 340
+    },
+    "HELSSC": {
+      "total": 13583,
+      "totalPage": 68
+    },
+    "HELWFC": {
+      "total": 45280,
+      "totalPage": 227
+    },
+    "HEL10SSC": {
+      "total": 6793,
+      "totalPage": 34
+    },
+    "HEL5PK10": {
+      "total": 13585,
+      "totalPage": 68
+    },
+    "HELPK10": {
+      "total": 67940,
+      "totalPage": 340
+    },
+    "HELGSPK10": {
+      "total": 67959,
+      "totalPage": 340
+    },
+    "HEL11X5": {
+      "total": 13592,
+      "totalPage": 68
+    },
+    "HEL1011X5": {
+      "total": 6797,
+      "totalPage": 34
+    },
+    "HELGS11X5": {
+      "total": 67979,
+      "totalPage": 340
+    },
+    "HEL10K3": {
+      "total": 6798,
+      "totalPage": 34
+    },
+    "HELGSK3": {
+      "total": 67980,
+      "totalPage": 340
+    },
+    "HELLHC": {
+      "total": 13596,
+      "totalPage": 68
+    },
+    "HEL3D": {
+      "total": 67980,
+      "totalPage": 340
+    }
+  },
+  "completed_latest": [
+    "ALNFFC",
+    "AOZ28",
+    "AOZPK28",
+    "AOZSSC",
+    "BABTB3FC",
+    "BABTB5FC",
+    "BCLC",
+    "BCPK10",
+    "CA28",
+    "CALK5",
+    "CAPK28",
+    "FC3D",
+    "FCKL8",
+    "FCPK10",
+    "FCSSC",
+    "FCSSQ",
+    "GRKENO",
+    "GRPK10",
+    "GRPK28",
+    "GRSSC",
+    "HEL1011X5",
+    "HEL10K3",
+    "HEL10SSC",
+    "HEL11X5",
+    "HEL3D",
+    "HEL5PK10",
+    "HELFFC",
+    "HELGS11X5",
+    "HELGSK3",
+    "HELLHC",
+    "HELSSC",
+    "HELWFC",
+    "HK6",
+    "HN4D",
+    "HN5FC",
+    "JISU11X5",
+    "JISU28",
+    "JISUGPK10",
+    "JISULHC",
+    "JISUPK10",
+    "LASPK10",
+    "MOLHC",
+    "MOPK10",
+    "NMOLHC",
+    "NZL28",
+    "NZLKENO",
+    "NZLPK28",
+    "NZLSSC",
+    "SG4D",
+    "SK28",
+    "SKPK10",
+    "SKSSC",
+    "TC11X5",
+    "TCBK3",
+    "TCG11X5",
+    "TCG1FPK10",
+    "TCG28",
+    "TCG3D",
+    "TCG4D",
+    "TCGFFC",
+    "TCGK3",
+    "TCGKENO",
+    "TCGLHC",
+    "TCGPK10",
+    "TCGSSC",
+    "TCGWFC",
+    "TCL28",
+    "TCMKLSF",
+    "TCP3P5",
+    "TCS5FC",
+    "TCSK3",
+    "TCSLHC",
+    "TCSPK10",
+    "TCT5FC",
+    "TJTX5FC",
+    "TJTXFFC",
+    "TW28",
+    "TW4D",
+    "TWBINGO",
+    "TWBSSC",
+    "TWLHC",
+    "TWLK5",
+    "TWPK28",
+    "TX10FC",
+    "TX28",
+    "TX3FC",
+    "TX5FC",
+    "TXFFC",
+    "WCLC",
+    "WCPK10",
+    "WCSSC",
+    "YG11X5",
+    "YGPK10"
+  ],
+  "completed_miss": [
+    "ALNFFC",
+    "AOZ28",
+    "AOZPK10",
+    "AOZPK28",
+    "AOZSSC",
+    "BABTB3FC",
+    "BABTB5FC",
+    "BABTBFFC",
+    "BCLC",
+    "CA28",
+    "CALK5",
+    "CAPK28",
+    "FC3D",
+    "FCPK10",
+    "GRKENO",
+    "GRPK10",
+    "GRPK28",
+    "GRSSC",
+    "HEL1011X5",
+    "HEL10K3",
+    "HEL10SSC",
+    "HEL11X5",
+    "HEL3D",
+    "HEL5PK10",
+    "HELFFC",
+    "HELGS11X5",
+    "HELGSK3",
+    "HELLHC",
+    "HELSSC",
+    "HK6",
+    "HN5FC",
+    "HNFFC",
+    "JISU11X5",
+    "JISU28",
+    "JISUK3",
+    "JISUSSC",
+    "LASPK10",
+    "MOLHC",
+    "MOPK10",
+    "NMOLHC",
+    "NZL28",
+    "NZLKENO",
+    "NZLPK28",
+    "NZLSSC",
+    "QXC",
+    "SG4D",
+    "SK28",
+    "SKKENO",
+    "SKPK10",
+    "SKSSC",
+    "TC11X5",
+    "TCBK3",
+    "TCG11X5",
+    "TCG1FPK10",
+    "TCG28",
+    "TCG3D",
+    "TCG4D",
+    "TCGK3",
+    "TCGKENO",
+    "TCGLHC",
+    "TCGPK10",
+    "TCGSSC",
+    "TCGWFC",
+    "TCL28",
+    "TCMKLSF",
+    "TCP3P5",
+    "TCS5FC",
+    "TCSK3",
+    "TCSLHC",
+    "TCSPK10",
+    "TJTX5FC",
+    "TW28",
+    "TW4D",
+    "TWBINGO",
+    "TWBPK10",
+    "TWBSSC",
+    "TWLHC",
+    "TWLK5",
+    "TWPK28",
+    "TX10FC",
+    "TX28",
+    "TX5FC",
+    "WCLC",
+    "WCPK10",
+    "WCSSC",
+    "YG11X5",
+    "YGPK10"
+  ],
+  "completed_forecast": [
+    "AOZ28",
+    "AOZSSC",
+    "BABTBFFC",
+    "CALK5",
+    "CJDLT",
+    "FCSSC",
+    "GRPK10",
+    "GRPK28",
+    "GRSSC",
+    "HEL11X5",
+    "HEL3D",
+    "HELGSK3",
+    "HELGSPK10",
+    "HELLHC",
+    "HELWFC",
+    "HN4D",
+    "HN5FC",
+    "JISU28",
+    "JISUGPK10",
+    "LASPK10",
+    "MOLHC",
+    "MOPK10",
+    "NMOLHC",
+    "NZL28",
+    "NZLPK28",
+    "SG4D",
+    "SKKENO",
+    "SKPK10",
+    "SKSSC",
+    "TCBK3",
+    "TCFFC",
+    "TCG1FPK10",
+    "TCG3D",
+    "TCGKENO",
+    "TCGLHC",
+    "TCJPK10",
+    "TCL28",
+    "TCP3P5",
+    "TCSK3",
+    "TCSLHC",
+    "TJTX5FC",
+    "TJTXFFC",
+    "TW4D",
+    "TWLK5",
+    "TWPK28",
+    "TX10FC",
+    "TX28",
+    "TX5FC",
+    "WCLC",
+    "WCPK10",
+    "WCSSC",
+    "YG11X5"
+  ],
+  "completed_live": [
+    "ALNFFC",
+    "AOZ28",
+    "AOZPK10",
+    "AOZSSC",
+    "BABTBFFC",
+    "BCLC",
+    "BCPK10",
+    "BCSSC",
+    "CA28",
+    "CALK5",
+    "CAPK28",
+    "CJDLT",
+    "FCKL8",
+    "FCPK10",
+    "FCSSC",
+    "GR28",
+    "GRKENO",
+    "GRPK10",
+    "GRPK28",
+    "GRSSC",
+    "HEL1011X5",
+    "HEL10SSC",
+    "HEL3D",
+    "HEL5PK10",
+    "HELFFC",
+    "HELGS11X5",
+    "HELGSK3",
+    "HELGSPK10",
+    "HELLHC",
+    "HELPK10",
+    "HELSSC",
+    "HELWFC",
+    "HK6",
+    "HN4D",
+    "HN5FC",
+    "HNFFC",
+    "JISU11X5",
+    "JISU28",
+    "JISUGPK10",
+    "JISUK3",
+    "JISULHC",
+    "JISUPK10",
+    "JISUSSC",
+    "LASPK10",
+    "MOLHC",
+    "MOPK10",
+    "NMOLHC",
+    "NZL28",
+    "NZLKENO",
+    "NZLPK10",
+    "NZLPK28",
+    "NZLSSC",
+    "SG4D",
+    "SK28",
+    "SKKENO",
+    "SKSSC",
+    "TCFFC",
+    "TCG11X5",
+    "TCG1FPK10",
+    "TCG3D",
+    "TCG4D",
+    "TCGFFC",
+    "TCGKENO",
+    "TCGLHC",
+    "TCGPK10",
+    "TCGSSC",
+    "TCGWFC",
+    "TCJPK10",
+    "TCL28",
+    "TCMKLSF",
+    "TCP3P5",
+    "TCS28",
+    "TCS5FC",
+    "TCSK3",
+    "TCSLHC",
+    "TCSPK10",
+    "TCT5FC",
+    "TJTX5FC",
+    "TJTXFFC",
+    "TW4D",
+    "TWBINGO",
+    "TWBPK10",
+    "TWBSSC",
+    "TWLHC",
+    "TWLK5",
+    "TWPK28",
+    "TX10FC",
+    "TX28",
+    "TX3FC",
+    "TX5FC",
+    "TXFFC",
+    "WCLC",
+    "WCPK10",
+    "WCSSC",
+    "YG11X5",
+    "YGK3",
+    "YGPK10",
+    "YGSSC"
+  ],
+  "completed_game_articles": [
+    "AOZ28",
+    "AOZPK10",
+    "AOZSSC",
+    "BABTB3FC",
+    "BABTBFFC",
+    "BCPK10",
+    "CA28",
+    "CALK5",
+    "CAPK28",
+    "CJDLT",
+    "FC3D",
+    "FCPK10",
+    "FCSSC",
+    "GR28",
+    "GRKENO",
+    "GRPK10",
+    "GRPK28",
+    "GRSSC",
+    "HEL1011X5",
+    "HEL11X5",
+    "HEL3D",
+    "HEL5PK10",
+    "HELFFC",
+    "HELGS11X5",
+    "HELGSK3",
+    "HELGSPK10",
+    "HELLHC",
+    "HELPK10",
+    "HELSSC",
+    "HELWFC",
+    "HK6",
+    "HN4D",
+    "HN5FC",
+    "HNFFC",
+    "JISU11X5",
+    "JISU28",
+    "JISUGPK10",
+    "JISUK3",
+    "JISULHC",
+    "JISUSSC",
+    "LASPK10",
+    "MOPK10",
+    "NMOLHC",
+    "NZL28",
+    "NZLKENO",
+    "NZLPK10",
+    "NZLPK28",
+    "NZLSSC",
+    "SG4D",
+    "SK28",
+    "SKKENO",
+    "SKSSC",
+    "TCFFC",
+    "TCG11X5",
+    "TCG1FPK10",
+    "TCG3D",
+    "TCG4D",
+    "TCGFFC",
+    "TCGKENO",
+    "TCGLHC",
+    "TCGPK10",
+    "TCGSSC",
+    "TCGWFC",
+    "TCJPK10",
+    "TCL28",
+    "TCMKLSF",
+    "TCP3P5",
+    "TCS28",
+    "TCS5FC",
+    "TCSK3",
+    "TCSLHC",
+    "TCSPK10",
+    "TCT5FC",
+    "TJTX5FC",
+    "TJTXFFC",
+    "TW28",
+    "TW4D",
+    "TWBINGO",
+    "TWBPK10",
+    "TWBSSC",
+    "TWLHC",
+    "TWLK5",
+    "TWPK28",
+    "TX10FC",
+    "TX28",
+    "TX3FC",
+    "TX5FC",
+    "TXFFC",
+    "WCLC",
+    "WCPK10",
+    "WCSSC",
+    "YG11X5",
+    "YGK3",
+    "YGSSC"
+  ],
+  "completed_articles": [
+    "1783",
+    "1784",
+    "1787",
+    "1788",
+    "1789"
+  ],
+  "phases_done": [
+    "site",
+    "catalog",
+    "draws",
+    "extras",
+    "articles"
+  ],
+  "updated_at": "2026-11-21T01:36:44.973889+00:00"
+}

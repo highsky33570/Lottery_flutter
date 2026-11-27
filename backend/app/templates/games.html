@@ -1,0 +1,30 @@
+{% extends "base.html" %}
+{% block content %}
+<div class="panel">
+  <form method="get" class="row">
+    <input type="text" name="q" value="{{ q }}" placeholder="搜索 code / 名称" style="max-width:260px"/>
+    <button class="btn" type="submit">搜索</button>
+  </form>
+</div>
+<div class="panel">
+  <table>
+    <thead>
+      <tr><th>Code</th><th>名称</th><th>分组</th><th>类型</th><th>全国</th><th>推荐</th><th>启用</th><th></th></tr>
+    </thead>
+    <tbody>
+    {% for g in games %}
+      <tr>
+        <td><code>{{ g.code }}</code></td>
+        <td>{{ g.short_name or g.name }}<div class="muted">{{ g.name }}</div></td>
+        <td>{{ g.group.name if g.group else g.group_id }}</td>
+        <td>{{ g.type or '-' }}</td>
+        <td>{% if g.is_national %}<span class="tag">是</span>{% else %}-{% endif %}</td>
+        <td>{% if g.is_featured %}<span class="tag">首页</span>{% else %}-{% endif %}</td>
+        <td>{% if g.enabled %}开{% else %}关{% endif %}</td>
+        <td><a href="/admin/games/{{ g.code }}">编辑</a></td>
+      </tr>
+    {% endfor %}
+    </tbody>
+  </table>
+</div>
+{% endblock %}

@@ -1,0 +1,35 @@
+{
+  "success": true,
+  "data": [
+    {
+      "id": 39,
+      "name": "广告图",
+      "image": "https://278250.com/public/uploads/develop/DO8jkDflsRFIZZrG.jpg",
+      "link": null
+    },
+    {
+      "id": 40,
+      "name": "滚动图1",
+      "image": "https://278250.com/public/uploads/develop/eAzAMbnr2eZ927UC.png",
+      "link": null
+    },
+    {
+      "id": 41,
+      "name": "滚动图2",
+      "image": "https://278250.com/public/uploads/develop/hFyZEpUJzFDTBo3T.png",
+      "link": null
+    },
+    {
+      "id": 43,
+      "name": "滚动图3",
+      "image": "https://278250.com/public/uploads/develop/kqH6wuLyDDB8yZxL.png",
+      "link": null
+    },
+    {
+      "id": 42,
+      "name": "滚动图2",
+      "image": "https://278250.com/public/uploads/develop/PLOBjU7135tHqUzQ.png",
+      "link": null
+    }
+  ]
+}

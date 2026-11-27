@@ -1,0 +1,169 @@
+{
+  "code": "TCSK3",
+  "collected_at": "2026-11-21T01:35:58.717340+00:00",
+  "response": {
+    "success": true,
+    "data": [
+      {
+        "series": null,
+        "content": [
+          {
+            "numbers": [
+              "12",
+              "13",
+              "10",
+              "14",
+              "9"
+            ],
+            "isOdd": false,
+            "isBig": true
+          }
+        ]
+      },
+      {
+        "series": "1005393728",
+        "content": [
+          {
+            "numbers": [
+              "12",
+              "11",
+              "13",
+              "14",
+              "9"
+            ],
+            "isOdd": true,
+            "isBig": true
+          }
+        ]
+      },
+      {
+        "series": "1005393727",
+        "content": [
+          {
+            "numbers": [
+              "12",
+              "11",
+              "13",
+              "10",
+              "9"
+            ],
+            "isOdd": true,
+            "isBig": true
+          }
+        ]
+      },
+      {
+        "series": "1005393726",
+        "content": [
+          {
+            "numbers": [
+              "12",
+              "11",
+              "13",
+              "10",
+              "14"
+            ],
+            "isOdd": false,
+            "isBig": true
+          }
+        ]
+      },
+      {
+        "series": "1005393725",
+        "content": [
+          {
+            "numbers": [
+              "12",
+              "11",
+              "13",
+              "14",
+              "9"
+            ],
+            "isOdd": true,
+            "isBig": true
+          }
+        ]
+      },
+      {
+        "series": "1005393724",
+        "content": [
+          {
+            "numbers": [
+              "12",
+              "11",
+              "13",
+              "9",
+              "10"
+            ],
+            "isOdd": true,
+            "isBig": true
+          }
+        ]
+      },
+      {
+        "series": "1005393723",
+        "content": [
+          {
+            "numbers": [
+              "12",
+              "11",
+              "13",
+              "9",
+              "10"
+            ],
+            "isOdd": true,
+            "isBig": true
+          }
+        ]
+      },
+      {
+        "series": "1005393722",
+        "content": [
+          {
+            "numbers": [
+              "12",
+              "13",
+              "6",
+              "10",
+              "9"
+            ],
+            "isOdd": false,
+            "isBig": false
+          }
+        ]
+      },
+      {
+        "series": "1005393721",
+        "content": [
+          {
+            "numbers": [
+              "12",
+              "13",
+              "6",
+              "10",
+              "9"
+            ],
+            "isOdd": false,
+            "isBig": false
+          }
+        ]
+      },
+      {
+        "series": "1005393720",
+        "content": [
+          {
+            "numbers": [
+              "13",
+              "6",
+              "8",
+              "10",
+              "9"
+            ],
+            "isOdd": false,
+            "isBig": false
+          }
+        ]
+      }
+    ]
+  }
+}

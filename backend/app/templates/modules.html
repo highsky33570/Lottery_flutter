@@ -1,0 +1,41 @@
+{% extends "base.html" %}
+{% block content %}
+<div class="panel">
+  <form method="post" action="/admin/modules/add" class="form-grid">
+    <div><label>ID</label><input name="id" required placeholder="expert"/></div>
+    <div><label>标题</label><input name="title" required/></div>
+    <div><label>图标</label><input name="icon" value="extension"/></div>
+    <div style="align-self:end"><button class="btn" type="submit">新增模块</button></div>
+  </form>
+</div>
+<div class="panel">
+  <table>
+    <thead><tr><th>ID</th><th>标题</th><th>就绪</th><th>启用</th><th>排序</th><th></th></tr></thead>
+    <tbody>
+    {% for m in modules %}
+      <tr>
+        <td>{{ m.id }}</td>
+        <td>
+          <form method="post" action="/admin/modules/{{ m.id }}" class="row">
+            <input name="title" value="{{ m.title }}"/>
+            <input name="icon" value="{{ m.icon }}" style="max-width:120px"/>
+            <input name="sort_order" value="{{ m.sort_order }}" style="max-width:70px"/>
+            <label><input type="checkbox" name="ready" {% if m.ready %}checked{% endif %}/> ready</label>
+            <label><input type="checkbox" name="enabled" {% if m.enabled %}checked{% endif %}/> 启用</label>
+            <button class="btn secondary" type="submit">保存</button>
+          </form>
+        </td>
+        <td>{{ m.ready }}</td>
+        <td>{{ m.enabled }}</td>
+        <td>{{ m.sort_order }}</td>
+        <td>
+          <form method="post" action="/admin/modules/{{ m.id }}/delete" onsubmit="return confirm('删除?')">
+            <button class="btn ghost" type="submit">删</button>
+          </form>
+        </td>
+      </tr>
+    {% endfor %}
+    </tbody>
+  </table>
+</div>
+{% endblock %}

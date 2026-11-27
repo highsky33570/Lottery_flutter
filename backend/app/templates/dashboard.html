@@ -1,0 +1,41 @@
+{% extends "base.html" %}
+{% block content %}
+<div class="cards">
+  <div class="card"><div class="label">彩种</div><div class="value">{{ stats.games }}</div></div>
+  <div class="card"><div class="label">最新开奖</div><div class="value">{{ stats.latest }}</div></div>
+  <div class="card"><div class="label">历史记录</div><div class="value">{{ stats.history }}</div></div>
+  <div class="card"><div class="label">资讯</div><div class="value">{{ stats.news }}</div></div>
+</div>
+<div class="panel">
+  <div class="row" style="justify-content:space-between">
+    <div>
+      <strong>爬取状态</strong>
+      <div class="muted">{{ scrape.last_status or '尚未运行' }}</div>
+      <div class="muted">最新同步: {{ scrape.last_latest_at or '-' }} · 全量: {{ scrape.last_full_at or '-' }} · 入库: {{ scrape.last_ingest_at or '-' }}</div>
+    </div>
+    <div class="row">
+      <a class="btn" href="/admin/scrape">管理定时</a>
+      <form method="post" action="/admin/scrape/run/latest" style="display:inline"><button class="btn secondary" type="submit">立即同步最新</button></form>
+    </div>
+  </div>
+  {% if scrape.last_error %}<p class="status-err">{{ scrape.last_error[:400] }}</p>{% endif %}
+</div>
+<div class="panel">
+  <strong>最近开奖</strong>
+  <table>
+    <thead><tr><th>彩种</th><th>期号</th><th>号码</th><th>时间</th></tr></thead>
+    <tbody>
+    {% for d in recent %}
+      <tr>
+        <td>{{ d.game.short_name or d.game.name if d.game else d.code }}</td>
+        <td>{{ d.series }}</td>
+        <td>{{ d.numbers }}</td>
+        <td>{{ d.win_time or '-' }}</td>
+      </tr>
+    {% else %}
+      <tr><td colspan="4" class="muted">暂无数据 — 请先「从 fixtures 初始化」或运行爬取</td></tr>
+    {% endfor %}
+    </tbody>
+  </table>
+</div>
+{% endblock %}

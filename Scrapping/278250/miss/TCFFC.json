@@ -1,0 +1,419 @@
+{
+  "code": "TCFFC",
+  "collected_at": "2026-11-21T01:35:48.798755+00:00",
+  "response": {
+    "success": true,
+    "data": {
+      "1": {
+        "0": {
+          "appear": 43,
+          "nowMiss": 19,
+          "todayMiss": 55,
+          "weekMiss": 66,
+          "monthMiss": 66,
+          "maxMiss": 115
+        },
+        "1": {
+          "appear": 58,
+          "nowMiss": 6,
+          "todayMiss": 30,
+          "weekMiss": 63,
+          "monthMiss": 83,
+          "maxMiss": 138
+        },
+        "2": {
+          "appear": 59,
+          "nowMiss": 2,
+          "todayMiss": 54,
+          "weekMiss": 54,
+          "monthMiss": 87,
+          "maxMiss": 110
+        },
+        "3": {
+          "appear": 44,
+          "nowMiss": 26,
+          "todayMiss": 41,
+          "weekMiss": 65,
+          "monthMiss": 100,
+          "maxMiss": 131
+        },
+        "4": {
+          "appear": 42,
+          "nowMiss": 20,
+          "todayMiss": 48,
+          "weekMiss": 69,
+          "monthMiss": 77,
+          "maxMiss": 126
+        },
+        "5": {
+          "appear": 64,
+          "nowMiss": 5,
+          "todayMiss": 31,
+          "weekMiss": 59,
+          "monthMiss": 69,
+          "maxMiss": 101
+        },
+        "6": {
+          "appear": 48,
+          "nowMiss": 13,
+          "todayMiss": 33,
+          "weekMiss": 57,
+          "monthMiss": 102,
+          "maxMiss": 115
+        },
+        "7": {
+          "appear": 52,
+          "nowMiss": 4,
+          "todayMiss": 47,
+          "weekMiss": 75,
+          "monthMiss": 75,
+          "maxMiss": 125
+        },
+        "8": {
+          "appear": 57,
+          "nowMiss": 0,
+          "todayMiss": 31,
+          "weekMiss": 81,
+          "monthMiss": 81,
+          "maxMiss": 101
+        },
+        "9": {
+          "appear": 49,
+          "nowMiss": 1,
+          "todayMiss": 34,
+          "weekMiss": 72,
+          "monthMiss": 74,
+          "maxMiss": 122
+        }
+      },
+      "2": {
+        "0": {
+          "appear": 65,
+          "nowMiss": 0,
+          "todayMiss": 33,
+          "weekMiss": 59,
+          "monthMiss": 86,
+          "maxMiss": 94
+        },
+        "1": {
+          "appear": 46,
+          "nowMiss": 5,
+          "todayMiss": 35,
+          "weekMiss": 56,
+          "monthMiss": 99,
+          "maxMiss": 123
+        },
+        "2": {
+          "appear": 51,
+          "nowMiss": 1,
+          "todayMiss": 45,
+          "weekMiss": 67,
+          "monthMiss": 75,
+          "maxMiss": 98
+        },
+        "3": {
+          "appear": 50,
+          "nowMiss": 2,
+          "todayMiss": 33,
+          "weekMiss": 54,
+          "monthMiss": 71,
+          "maxMiss": 115
+        },
+        "4": {
+          "appear": 42,
+          "nowMiss": 54,
+          "todayMiss": 55,
+          "weekMiss": 76,
+          "monthMiss": 81,
+          "maxMiss": 112
+        },
+        "5": {
+          "appear": 48,
+          "nowMiss": 3,
+          "todayMiss": 38,
+          "weekMiss": 67,
+          "monthMiss": 71,
+          "maxMiss": 108
+        },
+        "6": {
+          "appear": 53,
+          "nowMiss": 4,
+          "todayMiss": 36,
+          "weekMiss": 53,
+          "monthMiss": 79,
+          "maxMiss": 110
+        },
+        "7": {
+          "appear": 54,
+          "nowMiss": 7,
+          "todayMiss": 43,
+          "weekMiss": 74,
+          "monthMiss": 74,
+          "maxMiss": 121
+        },
+        "8": {
+          "appear": 55,
+          "nowMiss": 19,
+          "todayMiss": 33,
+          "weekMiss": 68,
+          "monthMiss": 110,
+          "maxMiss": 130
+        },
+        "9": {
+          "appear": 52,
+          "nowMiss": 26,
+          "todayMiss": 34,
+          "weekMiss": 75,
+          "monthMiss": 75,
+          "maxMiss": 128
+        }
+      },
+      "3": {
+        "0": {
+          "appear": 41,
+          "nowMiss": 21,
+          "todayMiss": 42,
+          "weekMiss": 100,
+          "monthMiss": 100,
+          "maxMiss": 100
+        },
+        "1": {
+          "appear": 64,
+          "nowMiss": 2,
+          "todayMiss": 31,
+          "weekMiss": 67,
+          "monthMiss": 67,
+          "maxMiss": 113
+        },
+        "2": {
+          "appear": 46,
+          "nowMiss": 28,
+          "todayMiss": 55,
+          "weekMiss": 78,
+          "monthMiss": 78,
+          "maxMiss": 120
+        },
+        "3": {
+          "appear": 46,
+          "nowMiss": 4,
+          "todayMiss": 52,
+          "weekMiss": 78,
+          "monthMiss": 78,
+          "maxMiss": 155
+        },
+        "4": {
+          "appear": 50,
+          "nowMiss": 1,
+          "todayMiss": 44,
+          "weekMiss": 68,
+          "monthMiss": 70,
+          "maxMiss": 105
+        },
+        "5": {
+          "appear": 58,
+          "nowMiss": 8,
+          "todayMiss": 37,
+          "weekMiss": 68,
+          "monthMiss": 72,
+          "maxMiss": 98
+        },
+        "6": {
+          "appear": 49,
+          "nowMiss": 0,
+          "todayMiss": 60,
+          "weekMiss": 69,
+          "monthMiss": 73,
+          "maxMiss": 113
+        },
+        "7": {
+          "appear": 55,
+          "nowMiss": 5,
+          "todayMiss": 37,
+          "weekMiss": 76,
+          "monthMiss": 81,
+          "maxMiss": 94
+        },
+        "8": {
+          "appear": 54,
+          "nowMiss": 11,
+          "todayMiss": 33,
+          "weekMiss": 53,
+          "monthMiss": 80,
+          "maxMiss": 112
+        },
+        "9": {
+          "appear": 53,
+          "nowMiss": 22,
+          "todayMiss": 31,
+          "weekMiss": 66,
+          "monthMiss": 80,
+          "maxMiss": 107
+        }
+      },
+      "4": {
+        "0": {
+          "appear": 46,
+          "nowMiss": 18,
+          "todayMiss": 52,
+          "weekMiss": 64,
+          "monthMiss": 78,
+          "maxMiss": 102
+        },
+        "1": {
+          "appear": 57,
+          "nowMiss": 3,
+          "todayMiss": 33,
+          "weekMiss": 69,
+          "monthMiss": 104,
+          "maxMiss": 117
+        },
+        "2": {
+          "appear": 58,
+          "nowMiss": 10,
+          "todayMiss": 34,
+          "weekMiss": 55,
+          "monthMiss": 80,
+          "maxMiss": 132
+        },
+        "3": {
+          "appear": 49,
+          "nowMiss": 2,
+          "todayMiss": 38,
+          "weekMiss": 106,
+          "monthMiss": 106,
+          "maxMiss": 138
+        },
+        "4": {
+          "appear": 48,
+          "nowMiss": 0,
+          "todayMiss": 46,
+          "weekMiss": 62,
+          "monthMiss": 66,
+          "maxMiss": 111
+        },
+        "5": {
+          "appear": 48,
+          "nowMiss": 8,
+          "todayMiss": 41,
+          "weekMiss": 54,
+          "monthMiss": 81,
+          "maxMiss": 99
+        },
+        "6": {
+          "appear": 54,
+          "nowMiss": 1,
+          "todayMiss": 64,
+          "weekMiss": 67,
+          "monthMiss": 84,
+          "maxMiss": 126
+        },
+        "7": {
+          "appear": 52,
+          "nowMiss": 6,
+          "todayMiss": 45,
+          "weekMiss": 65,
+          "monthMiss": 76,
+          "maxMiss": 97
+        },
+        "8": {
+          "appear": 48,
+          "nowMiss": 4,
+          "todayMiss": 38,
+          "weekMiss": 76,
+          "monthMiss": 76,
+          "maxMiss": 100
+        },
+        "9": {
+          "appear": 56,
+          "nowMiss": 5,
+          "todayMiss": 50,
+          "weekMiss": 67,
+          "monthMiss": 80,
+          "maxMiss": 142
+        }
+      },
+      "5": {
+        "0": {
+          "appear": 61,
+          "nowMiss": 8,
+          "todayMiss": 33,
+          "weekMiss": 113,
+          "monthMiss": 113,
+          "maxMiss": 133
+        },
+        "1": {
+          "appear": 41,
+          "nowMiss": 1,
+          "todayMiss": 48,
+          "weekMiss": 68,
+          "monthMiss": 74,
+          "maxMiss": 94
+        },
+        "2": {
+          "appear": 52,
+          "nowMiss": 14,
+          "todayMiss": 42,
+          "weekMiss": 63,
+          "monthMiss": 70,
+          "maxMiss": 121
+        },
+        "3": {
+          "appear": 53,
+          "nowMiss": 19,
+          "todayMiss": 41,
+          "weekMiss": 101,
+          "monthMiss": 101,
+          "maxMiss": 105
+        },
+        "4": {
+          "appear": 54,
+          "nowMiss": 4,
+          "todayMiss": 52,
+          "weekMiss": 69,
+          "monthMiss": 90,
+          "maxMiss": 102
+        },
+        "5": {
+          "appear": 46,
+          "nowMiss": 3,
+          "todayMiss": 46,
+          "weekMiss": 90,
+          "monthMiss": 90,
+          "maxMiss": 121
+        },
+        "6": {
+          "appear": 49,
+          "nowMiss": 16,
+          "todayMiss": 52,
+          "weekMiss": 59,
+          "monthMiss": 77,
+          "maxMiss": 123
+        },
+        "7": {
+          "appear": 61,
+          "nowMiss": 7,
+          "todayMiss": 40,
+          "weekMiss": 60,
+          "monthMiss": 68,
+          "maxMiss": 123
+        },
+        "8": {
+          "appear": 46,
+          "nowMiss": 0,
+          "todayMiss": 60,
+          "weekMiss": 68,
+          "monthMiss": 94,
+          "maxMiss": 154
+        },
+        "9": {
+          "appear": 53,
+          "nowMiss": 13,
+          "todayMiss": 48,
+          "weekMiss": 53,
+          "monthMiss": 85,
+          "maxMiss": 131
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,481 @@
+{
+  "collected_at": "2026-11-21T01:36:44.976818+00:00",
+  "base_url": "https://278250.com",
+  "game_count": 115,
+  "phases_done": [
+    "site",
+    "catalog",
+    "draws",
+    "extras",
+    "articles"
+  ],
+  "draw_files": 115,
+  "draw_totals": {
+    "YGSSC": {
+      "total": 34976,
+      "totalPage": 175
+    },
+    "YGPK10": {
+      "total": 34979,
+      "totalPage": 175
+    },
+    "YG11X5": {
+      "total": 35116,
+      "totalPage": 176
+    },
+    "YGK3": {
+      "total": 35120,
+      "totalPage": 176
+    },
+    "YG28": {
+      "total": 35123,
+      "totalPage": 176
+    },
+    "BABTBFFC": {
+      "total": 70272,
+      "totalPage": 352
+    },
+    "BABTB3FC": {
+      "total": 23425,
+      "totalPage": 118
+    },
+    "BABTB5FC": {
+      "total": 14055,
+      "totalPage": 71
+    },
+    "TCT5FC": {
+      "total": 13468,
+      "totalPage": 68
+    },
+    "TCFFC": {
+      "total": 67365,
+      "totalPage": 337
+    },
+    "TCS5FC": {
+      "total": 13474,
+      "totalPage": 68
+    },
+    "TCSPK10": {
+      "total": 44918,
+      "totalPage": 225
+    },
+    "TCJPK10": {
+      "total": 13416,
+      "totalPage": 68
+    },
+    "TC11X5": {
+      "total": 33693,
+      "totalPage": 169
+    },
+    "TCSK3": {
+      "total": 89894,
+      "totalPage": 450
+    },
+    "TCBK3": {
+      "total": 13425,
+      "totalPage": 68
+    },
+    "TCL28": {
+      "total": 13425,
+      "totalPage": 68
+    },
+    "TCS28": {
+      "total": 13485,
+      "totalPage": 68
+    },
+    "TCSLHC": {
+      "total": 13426,
+      "totalPage": 68
+    },
+    "TCMKLSF": {
+      "total": 44959,
+      "totalPage": 225
+    },
+    "TCG1FPK10": {
+      "total": 70403,
+      "totalPage": 353
+    },
+    "TCGPK10": {
+      "total": 14082,
+      "totalPage": 71
+    },
+    "TCGFFC": {
+      "total": 70433,
+      "totalPage": 353
+    },
+    "TCGSSC": {
+      "total": 14087,
+      "totalPage": 71
+    },
+    "TCGWFC": {
+      "total": 46966,
+      "totalPage": 235
+    },
+    "TCGLHC": {
+      "total": 70473,
+      "totalPage": 353
+    },
+    "TCG28": {
+      "total": 70497,
+      "totalPage": 353
+    },
+    "TCG11X5": {
+      "total": 14100,
+      "totalPage": 71
+    },
+    "TCGK3": {
+      "total": 70521,
+      "totalPage": 353
+    },
+    "TCG3D": {
+      "total": 70545,
+      "totalPage": 353
+    },
+    "TCG4D": {
+      "total": 14110,
+      "totalPage": 71
+    },
+    "MOPK10": {
+      "total": 14110,
+      "totalPage": 71
+    },
+    "AOZPK10": {
+      "total": 14128,
+      "totalPage": 71
+    },
+    "LASPK10": {
+      "total": 8769,
+      "totalPage": 44
+    },
+    "BCPK10": {
+      "total": 19370,
+      "totalPage": 97
+    },
+    "FCPK10": {
+      "total": 45,
+      "totalPage": 1
+    },
+    "GRPK10": {
+      "total": 13944,
+      "totalPage": 70
+    },
+    "NZLPK10": {
+      "total": 200,
+      "totalPage": 1
+    },
+    "SKPK10": {
+      "total": 35106,
+      "totalPage": 176
+    },
+    "TWBPK10": {
+      "total": 9947,
+      "totalPage": 50
+    },
+    "WCPK10": {
+      "total": 12789,
+      "totalPage": 64
+    },
+    "TXFFC": {
+      "total": 70596,
+      "totalPage": 353
+    },
+    "TX3FC": {
+      "total": 23533,
+      "totalPage": 118
+    },
+    "TX5FC": {
+      "total": 14120,
+      "totalPage": 71
+    },
+    "TX10FC": {
+      "total": 7060,
+      "totalPage": 36
+    },
+    "BCSSC": {
+      "total": 19386,
+      "totalPage": 97
+    },
+    "WCSSC": {
+      "total": 12796,
+      "totalPage": 64
+    },
+    "CALK5": {
+      "total": 19385,
+      "totalPage": 97
+    },
+    "TWLK5": {
+      "total": 9947,
+      "totalPage": 50
+    },
+    "ALNFFC": {
+      "total": 70630,
+      "totalPage": 354
+    },
+    "AOZSSC": {
+      "total": 14142,
+      "totalPage": 71
+    },
+    "FCSSC": {
+      "total": 45,
+      "totalPage": 1
+    },
+    "TWBSSC": {
+      "total": 9947,
+      "totalPage": 50
+    },
+    "SKSSC": {
+      "total": 35142,
+      "totalPage": 176
+    },
+    "NZLSSC": {
+      "total": 200,
+      "totalPage": 1
+    },
+    "GRSSC": {
+      "total": 13961,
+      "totalPage": 70
+    },
+    "HNFFC": {
+      "total": 70664,
+      "totalPage": 354
+    },
+    "HN5FC": {
+      "total": 14133,
+      "totalPage": 71
+    },
+    "TJTXFFC": {
+      "total": 70681,
+      "totalPage": 354
+    },
+    "TJTX5FC": {
+      "total": 14137,
+      "totalPage": 71
+    },
+    "CA28": {
+      "total": 19408,
+      "totalPage": 98
+    },
+    "CAPK28": {
+      "total": 19409,
+      "totalPage": 98
+    },
+    "TW28": {
+      "total": 9947,
+      "totalPage": 50
+    },
+    "TWPK28": {
+      "total": 9947,
+      "totalPage": 50
+    },
+    "GR28": {
+      "total": 13971,
+      "totalPage": 70
+    },
+    "GRPK28": {
+      "total": 13969,
+      "totalPage": 70
+    },
+    "NZL28": {
+      "total": 200,
+      "totalPage": 1
+    },
+    "NZLPK28": {
+      "total": 200,
+      "totalPage": 1
+    },
+    "SK28": {
+      "total": 35171,
+      "totalPage": 176
+    },
+    "SKPK28": {
+      "total": 35174,
+      "totalPage": 176
+    },
+    "TX28": {
+      "total": 70724,
+      "totalPage": 354
+    },
+    "AOZ28": {
+      "total": 14162,
+      "totalPage": 71
+    },
+    "AOZPK28": {
+      "total": 14163,
+      "totalPage": 71
+    },
+    "HK6": {
+      "total": 18,
+      "totalPage": 1
+    },
+    "TWLHC": {
+      "total": 14,
+      "totalPage": 1
+    },
+    "SGTOTOLHC": {
+      "total": 14,
+      "totalPage": 1
+    },
+    "MOLHC": {
+      "total": 49,
+      "totalPage": 1
+    },
+    "NMOLHC": {
+      "total": 49,
+      "totalPage": 1
+    },
+    "FC3D": {
+      "total": 45,
+      "totalPage": 1
+    },
+    "TCP3P5": {
+      "total": 45,
+      "totalPage": 1
+    },
+    "HN4D": {
+      "total": 19,
+      "totalPage": 1
+    },
+    "QXC": {
+      "total": 19,
+      "totalPage": 1
+    },
+    "CJDLT": {
+      "total": 20,
+      "totalPage": 1
+    },
+    "FCSSQ": {
+      "total": 19,
+      "totalPage": 1
+    },
+    "SG4D": {
+      "total": 21,
+      "totalPage": 1
+    },
+    "TW4D": {
+      "total": 42,
+      "totalPage": 1
+    },
+    "JISUSSC": {
+      "total": 56592,
+      "totalPage": 283
+    },
+    "JISUPK10": {
+      "total": 56602,
+      "totalPage": 284
+    },
+    "JISUGPK10": {
+      "total": 56611,
+      "totalPage": 284
+    },
+    "JISUK3": {
+      "total": 56620,
+      "totalPage": 284
+    },
+    "JISU11X5": {
+      "total": 56631,
+      "totalPage": 284
+    },
+    "JISU28": {
+      "total": 56641,
+      "totalPage": 284
+    },
+    "JISULHC": {
+      "total": 14160,
+      "totalPage": 71
+    },
+    "FCKL8": {
+      "total": 45,
+      "totalPage": 1
+    },
+    "BCLC": {
+      "total": 19442,
+      "totalPage": 98
+    },
+    "WCLC": {
+      "total": 12836,
+      "totalPage": 65
+    },
+    "TCGKENO": {
+      "total": 70825,
+      "totalPage": 355
+    },
+    "TWBINGO": {
+      "total": 9947,
+      "totalPage": 50
+    },
+    "GRKENO": {
+      "total": 13998,
+      "totalPage": 70
+    },
+    "NZLKENO": {
+      "total": 200,
+      "totalPage": 1
+    },
+    "SKKENO": {
+      "total": 35237,
+      "totalPage": 177
+    },
+    "HELFFC": {
+      "total": 67910,
+      "totalPage": 340
+    },
+    "HELSSC": {
+      "total": 13583,
+      "totalPage": 68
+    },
+    "HELWFC": {
+      "total": 45280,
+      "totalPage": 227
+    },
+    "HEL10SSC": {
+      "total": 6793,
+      "totalPage": 34
+    },
+    "HEL5PK10": {
+      "total": 13585,
+      "totalPage": 68
+    },
+    "HELPK10": {
+      "total": 67940,
+      "totalPage": 340
+    },
+    "HELGSPK10": {
+      "total": 67959,
+      "totalPage": 340
+    },
+    "HEL11X5": {
+      "total": 13592,
+      "totalPage": 68
+    },
+    "HEL1011X5": {
+      "total": 6797,
+      "totalPage": 34
+    },
+    "HELGS11X5": {
+      "total": 67979,
+      "totalPage": 340
+    },
+    "HEL10K3": {
+      "total": 6798,
+      "totalPage": 34
+    },
+    "HELGSK3": {
+      "total": 67980,
+      "totalPage": 340
+    },
+    "HELLHC": {
+      "total": 13596,
+      "totalPage": 68
+    },
+    "HEL3D": {
+      "total": 67980,
+      "totalPage": 340
+    }
+  },
+  "completed_latest": 93,
+  "completed_miss": 87,
+  "completed_forecast": 52,
+  "completed_live": 98,
+  "completed_articles": 5,
+  "output_dir": "C:\\Scrapping\\278250"
+}

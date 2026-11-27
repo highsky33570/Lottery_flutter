@@ -1,0 +1,25 @@
+{
+  "success": true,
+  "data": [
+    {
+      "code": "MOPK10",
+      "name": "澳门飞艇",
+      "type": "PK10"
+    },
+    {
+      "code": "CAPK28",
+      "name": "加拿大PK28",
+      "type": "PC28"
+    },
+    {
+      "code": "HK6",
+      "name": "香港⑥合彩",
+      "type": "LHC"
+    },
+    {
+      "code": "YGSSC",
+      "name": "EOS阳光时时彩",
+      "type": "SSC"
+    }
+  ]
+}

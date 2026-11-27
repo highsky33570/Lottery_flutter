@@ -1,0 +1,619 @@
+{
+  "code": "HN5FC",
+  "collected_at": "2026-11-21T01:36:12.271104+00:00",
+  "response": {
+    "success": true,
+    "data": [
+      {
+        "series": null,
+        "content": [
+          {
+            "numbers": [
+              "6",
+              "7",
+              "5",
+              "2",
+              "8"
+            ],
+            "isOdd": false,
+            "isBig": true
+          },
+          {
+            "numbers": [
+              "5",
+              "6",
+              "0",
+              "4",
+              "8"
+            ],
+            "isOdd": false,
+            "isBig": false
+          },
+          {
+            "numbers": [
+              "0",
+              "3",
+              "7",
+              "5",
+              "9"
+            ],
+            "isOdd": true,
+            "isBig": false
+          },
+          {
+            "numbers": [
+              "0",
+              "4",
+              "2",
+              "5",
+              "3"
+            ],
+            "isOdd": false,
+            "isBig": false
+          },
+          {
+            "numbers": [
+              "9",
+              "1",
+              "0",
+              "4",
+              "7"
+            ],
+            "isOdd": true,
+            "isBig": false
+          }
+        ],
+        "dragonType": 0
+      },
+      {
+        "series": "20261121-0115",
+        "content": [
+          {
+            "numbers": [
+              "6",
+              "3",
+              "5",
+              "2",
+              "8"
+            ],
+            "isOdd": false,
+            "isBig": false
+          },
+          {
+            "numbers": [
+              "5",
+              "2",
+              "6",
+              "4",
+              "8"
+            ],
+            "isOdd": false,
+            "isBig": false
+          },
+          {
+            "numbers": [
+              "3",
+              "7",
+              "2",
+              "5",
+              "9"
+            ],
+            "isOdd": true,
+            "isBig": false
+          },
+          {
+            "numbers": [
+              "0",
+              "2",
+              "8",
+              "5",
+              "3"
+            ],
+            "isOdd": false,
+            "isBig": false
+          },
+          {
+            "numbers": [
+              "5",
+              "9",
+              "1",
+              "4",
+              "7"
+            ],
+            "isOdd": true,
+            "isBig": false
+          }
+        ],
+        "dragonType": 1
+      },
+      {
+        "series": "20261121-0114",
+        "content": [
+          {
+            "numbers": [
+              "6",
+              "3",
+              "5",
+              "2",
+              "8"
+            ],
+            "isOdd": false,
+            "isBig": false
+          },
+          {
+            "numbers": [
+              "5",
+              "2",
+              "0",
+              "4",
+              "8"
+            ],
+            "isOdd": false,
+            "isBig": false
+          },
+          {
+            "numbers": [
+              "3",
+              "7",
+              "2",
+              "5",
+              "9"
+            ],
+            "isOdd": true,
+            "isBig": false
+          },
+          {
+            "numbers": [
+              "0",
+              "2",
+              "8",
+              "5",
+              "3"
+            ],
+            "isOdd": false,
+            "isBig": false
+          },
+          {
+            "numbers": [
+              "5",
+              "1",
+              "0",
+              "4",
+              "7"
+            ],
+            "isOdd": true,
+            "isBig": false
+          }
+        ],
+        "dragonType": 0
+      },
+      {
+        "series": "20261121-0113",
+        "content": [
+          {
+            "numbers": [
+              "6",
+              "5",
+              "7",
+              "2",
+              "8"
+            ],
+            "isOdd": false,
+            "isBig": true
+          },
+          {
+            "numbers": [
+              "5",
+              "2",
+              "0",
+              "4",
+              "8"
+            ],
+            "isOdd": false,
+            "isBig": false
+          },
+          {
+            "numbers": [
+              "0",
+              "3",
+              "2",
+              "5",
+              "9"
+            ],
+            "isOdd": true,
+            "isBig": false
+          },
+          {
+            "numbers": [
+              "0",
+              "2",
+              "8",
+              "5",
+              "3"
+            ],
+            "isOdd": false,
+            "isBig": false
+          },
+          {
+            "numbers": [
+              "5",
+              "9",
+              "0",
+              "4",
+              "7"
+            ],
+            "isOdd": true,
+            "isBig": false
+          }
+        ],
+        "dragonType": 0
+      },
+      {
+        "series": "20261121-0112",
+        "content": [
+          {
+            "numbers": [
+              "6",
+              "7",
+              "3",
+              "2",
+              "8"
+            ],
+            "isOdd": false,
+            "isBig": true
+          },
+          {
+            "numbers": [
+              "5",
+              "2",
+              "0",
+              "4",
+              "8"
+            ],
+            "isOdd": false,
+            "isBig": false
+          },
+          {
+            "numbers": [
+              "3",
+              "2",
+              "6",
+              "5",
+              "9"
+            ],
+            "isOdd": true,
+            "isBig": false
+          },
+          {
+            "numbers": [
+              "0",
+              "2",
+              "4",
+              "5",
+              "3"
+            ],
+            "isOdd": false,
+            "isBig": false
+          },
+          {
+            "numbers": [
+              "5",
+              "9",
+              "0",
+              "4",
+              "7"
+            ],
+            "isOdd": true,
+            "isBig": false
+          }
+        ],
+        "dragonType": 0
+      },
+      {
+        "series": "20261121-0111",
+        "content": [
+          {
+            "numbers": [
+              "6",
+              "7",
+              "3",
+              "2",
+              "8"
+            ],
+            "isOdd": false,
+            "isBig": true
+          },
+          {
+            "numbers": [
+              "5",
+              "2",
+              "0",
+              "9",
+              "4"
+            ],
+            "isOdd": false,
+            "isBig": false
+          },
+          {
+            "numbers": [
+              "0",
+              "3",
+              "2",
+              "5",
+              "9"
+            ],
+            "isOdd": true,
+            "isBig": false
+          },
+          {
+            "numbers": [
+              "0",
+              "2",
+              "4",
+              "5",
+              "3"
+            ],
+            "isOdd": false,
+            "isBig": false
+          },
+          {
+            "numbers": [
+              "5",
+              "9",
+              "0",
+              "4",
+              "7"
+            ],
+            "isOdd": true,
+            "isBig": false
+          }
+        ],
+        "dragonType": 0
+      },
+      {
+        "series": "20261121-0110",
+        "content": [
+          {
+            "numbers": [
+              "6",
+              "7",
+              "3",
+              "0",
+              "8"
+            ],
+            "isOdd": false,
+            "isBig": true
+          },
+          {
+            "numbers": [
+              "5",
+              "2",
+              "0",
+              "4",
+              "8"
+            ],
+            "isOdd": false,
+            "isBig": false
+          },
+          {
+            "numbers": [
+              "0",
+              "2",
+              "6",
+              "5",
+              "9"
+            ],
+            "isOdd": false,
+            "isBig": false
+          },
+          {
+            "numbers": [
+              "0",
+              "2",
+              "4",
+              "9",
+              "3"
+            ],
+            "isOdd": false,
+            "isBig": false
+          },
+          {
+            "numbers": [
+              "5",
+              "9",
+              "0",
+              "4",
+              "7"
+            ],
+            "isOdd": true,
+            "isBig": false
+          }
+        ],
+        "dragonType": 1
+      },
+      {
+        "series": "20261121-0109",
+        "content": [
+          {
+            "numbers": [
+              "6",
+              "7",
+              "3",
+              "2",
+              "8"
+            ],
+            "isOdd": false,
+            "isBig": true
+          },
+          {
+            "numbers": [
+              "5",
+              "2",
+              "6",
+              "4",
+              "8"
+            ],
+            "isOdd": false,
+            "isBig": false
+          },
+          {
+            "numbers": [
+              "0",
+              "2",
+              "6",
+              "5",
+              "9"
+            ],
+            "isOdd": false,
+            "isBig": false
+          },
+          {
+            "numbers": [
+              "0",
+              "2",
+              "4",
+              "9",
+              "3"
+            ],
+            "isOdd": false,
+            "isBig": false
+          },
+          {
+            "numbers": [
+              "5",
+              "9",
+              "0",
+              "4",
+              "7"
+            ],
+            "isOdd": true,
+            "isBig": false
+          }
+        ],
+        "dragonType": 0
+      },
+      {
+        "series": "20261121-0108",
+        "content": [
+          {
+            "numbers": [
+              "6",
+              "7",
+              "3",
+              "2",
+              "8"
+            ],
+            "isOdd": false,
+            "isBig": true
+          },
+          {
+            "numbers": [
+              "5",
+              "2",
+              "6",
+              "4",
+              "8"
+            ],
+            "isOdd": false,
+            "isBig": false
+          },
+          {
+            "numbers": [
+              "0",
+              "2",
+              "6",
+              "5",
+              "9"
+            ],
+            "isOdd": false,
+            "isBig": false
+          },
+          {
+            "numbers": [
+              "2",
+              "4",
+              "7",
+              "9",
+              "3"
+            ],
+            "isOdd": true,
+            "isBig": false
+          },
+          {
+            "numbers": [
+              "5",
+              "9",
+              "0",
+              "4",
+              "7"
+            ],
+            "isOdd": true,
+            "isBig": false
+          }
+        ],
+        "dragonType": 0
+      },
+      {
+        "series": "20261121-0107",
+        "content": [
+          {
+            "numbers": [
+              "6",
+              "7",
+              "3",
+              "2",
+              "8"
+            ],
+            "isOdd": false,
+            "isBig": true
+          },
+          {
+            "numbers": [
+              "5",
+              "6",
+              "0",
+              "4",
+              "8"
+            ],
+            "isOdd": false,
+            "isBig": false
+          },
+          {
+            "numbers": [
+              "2",
+              "6",
+              "7",
+              "4",
+              "9"
+            ],
+            "isOdd": false,
+            "isBig": true
+          },
+          {
+            "numbers": [
+              "0",
+              "2",
+              "4",
+              "9",
+              "3"
+            ],
+            "isOdd": false,
+            "isBig": false
+          },
+          {
+            "numbers": [
+              "5",
+              "9",
+              "0",
+              "4",
+              "7"
+            ],
+            "isOdd": true,
+            "isBig": false
+          }
+        ],
+        "dragonType": 0
+      }
+    ]
+  }
+}

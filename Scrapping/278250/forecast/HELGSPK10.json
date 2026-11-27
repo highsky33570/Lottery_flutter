@@ -1,0 +1,1229 @@
+{
+  "code": "HELGSPK10",
+  "collected_at": "2026-11-18T22:36:27.997584+00:00",
+  "response": {
+    "success": true,
+    "data": [
+      {
+        "series": null,
+        "content": [
+          {
+            "numbers": [
+              "06",
+              "10",
+              "01",
+              "09",
+              "04"
+            ],
+            "isOdd": false,
+            "isBig": true
+          },
+          {
+            "numbers": [
+              "07",
+              "02",
+              "06",
+              "04",
+              "05"
+            ],
+            "isOdd": false,
+            "isBig": false
+          },
+          {
+            "numbers": [
+              "01",
+              "05",
+              "10",
+              "03",
+              "02"
+            ],
+            "isOdd": true,
+            "isBig": false
+          },
+          {
+            "numbers": [
+              "03",
+              "10",
+              "08",
+              "06",
+              "07"
+            ],
+            "isOdd": false,
+            "isBig": true
+          },
+          {
+            "numbers": [
+              "01",
+              "10",
+              "02",
+              "07",
+              "04"
+            ],
+            "isOdd": false,
+            "isBig": false
+          },
+          {
+            "numbers": [
+              "02",
+              "07",
+              "03",
+              "06",
+              "10"
+            ],
+            "isOdd": false,
+            "isBig": true
+          },
+          {
+            "numbers": [
+              "04",
+              "06",
+              "02",
+              "01",
+              "07"
+            ],
+            "isOdd": false,
+            "isBig": false
+          },
+          {
+            "numbers": [
+              "01",
+              "09",
+              "05",
+              "08",
+              "04"
+            ],
+            "isOdd": true,
+            "isBig": false
+          },
+          {
+            "numbers": [
+              "04",
+              "10",
+              "07",
+              "06",
+              "03"
+            ],
+            "isOdd": false,
+            "isBig": true
+          },
+          {
+            "numbers": [
+              "04",
+              "07",
+              "03",
+              "01",
+              "08"
+            ],
+            "isOdd": true,
+            "isBig": false
+          }
+        ],
+        "CSSum": [
+          "11",
+          "8",
+          "6",
+          "10",
+          "12"
+        ]
+      },
+      {
+        "series": "3862980",
+        "content": [
+          {
+            "numbers": [
+              "06",
+              "10",
+              "01",
+              "09",
+              "04"
+            ],
+            "isOdd": false,
+            "isBig": true
+          },
+          {
+            "numbers": [
+              "07",
+              "02",
+              "08",
+              "04",
+              "05"
+            ],
+            "isOdd": false,
+            "isBig": false
+          },
+          {
+            "numbers": [
+              "01",
+              "05",
+              "10",
+              "07",
+              "02"
+            ],
+            "isOdd": true,
+            "isBig": false
+          },
+          {
+            "numbers": [
+              "10",
+              "08",
+              "09",
+              "06",
+              "07"
+            ],
+            "isOdd": false,
+            "isBig": true
+          },
+          {
+            "numbers": [
+              "05",
+              "10",
+              "02",
+              "07",
+              "04"
+            ],
+            "isOdd": false,
+            "isBig": false
+          },
+          {
+            "numbers": [
+              "02",
+              "03",
+              "04",
+              "06",
+              "10"
+            ],
+            "isOdd": false,
+            "isBig": false
+          },
+          {
+            "numbers": [
+              "04",
+              "06",
+              "02",
+              "01",
+              "07"
+            ],
+            "isOdd": false,
+            "isBig": false
+          },
+          {
+            "numbers": [
+              "01",
+              "05",
+              "02",
+              "10",
+              "04"
+            ],
+            "isOdd": false,
+            "isBig": false
+          },
+          {
+            "numbers": [
+              "04",
+              "10",
+              "07",
+              "06",
+              "03"
+            ],
+            "isOdd": false,
+            "isBig": true
+          },
+          {
+            "numbers": [
+              "07",
+              "03",
+              "06",
+              "01",
+              "08"
+            ],
+            "isOdd": true,
+            "isBig": true
+          }
+        ],
+        "CSSum": [
+          "8",
+          "11",
+          "14",
+          "12",
+          "6"
+        ]
+      },
+      {
+        "series": "3862979",
+        "content": [
+          {
+            "numbers": [
+              "06",
+              "10",
+              "01",
+              "02",
+              "09"
+            ],
+            "isOdd": false,
+            "isBig": true
+          },
+          {
+            "numbers": [
+              "07",
+              "08",
+              "06",
+              "04",
+              "05"
+            ],
+            "isOdd": false,
+            "isBig": true
+          },
+          {
+            "numbers": [
+              "01",
+              "10",
+              "04",
+              "07",
+              "02"
+            ],
+            "isOdd": false,
+            "isBig": false
+          },
+          {
+            "numbers": [
+              "10",
+              "08",
+              "09",
+              "06",
+              "07"
+            ],
+            "isOdd": false,
+            "isBig": true
+          },
+          {
+            "numbers": [
+              "05",
+              "10",
+              "01",
+              "07",
+              "04"
+            ],
+            "isOdd": true,
+            "isBig": false
+          },
+          {
+            "numbers": [
+              "02",
+              "07",
+              "03",
+              "05",
+              "06"
+            ],
+            "isOdd": true,
+            "isBig": false
+          },
+          {
+            "numbers": [
+              "04",
+              "02",
+              "08",
+              "01",
+              "07"
+            ],
+            "isOdd": false,
+            "isBig": false
+          },
+          {
+            "numbers": [
+              "01",
+              "05",
+              "09",
+              "10",
+              "04"
+            ],
+            "isOdd": true,
+            "isBig": false
+          },
+          {
+            "numbers": [
+              "04",
+              "10",
+              "07",
+              "06",
+              "03"
+            ],
+            "isOdd": false,
+            "isBig": true
+          },
+          {
+            "numbers": [
+              "03",
+              "04",
+              "06",
+              "01",
+              "08"
+            ],
+            "isOdd": false,
+            "isBig": false
+          }
+        ],
+        "CSSum": [
+          "14",
+          "6",
+          "8",
+          "9",
+          "10"
+        ]
+      },
+      {
+        "series": "3862978",
+        "content": [
+          {
+            "numbers": [
+              "06",
+              "01",
+              "05",
+              "09",
+              "04"
+            ],
+            "isOdd": true,
+            "isBig": false
+          },
+          {
+            "numbers": [
+              "07",
+              "02",
+              "06",
+              "04",
+              "05"
+            ],
+            "isOdd": false,
+            "isBig": false
+          },
+          {
+            "numbers": [
+              "01",
+              "10",
+              "05",
+              "07",
+              "02"
+            ],
+            "isOdd": true,
+            "isBig": false
+          },
+          {
+            "numbers": [
+              "03",
+              "10",
+              "08",
+              "06",
+              "07"
+            ],
+            "isOdd": false,
+            "isBig": true
+          },
+          {
+            "numbers": [
+              "05",
+              "10",
+              "02",
+              "07",
+              "04"
+            ],
+            "isOdd": false,
+            "isBig": false
+          },
+          {
+            "numbers": [
+              "02",
+              "03",
+              "04",
+              "06",
+              "10"
+            ],
+            "isOdd": false,
+            "isBig": false
+          },
+          {
+            "numbers": [
+              "04",
+              "02",
+              "06",
+              "01",
+              "07"
+            ],
+            "isOdd": false,
+            "isBig": false
+          },
+          {
+            "numbers": [
+              "01",
+              "05",
+              "09",
+              "08",
+              "04"
+            ],
+            "isOdd": true,
+            "isBig": false
+          },
+          {
+            "numbers": [
+              "04",
+              "10",
+              "07",
+              "06",
+              "03"
+            ],
+            "isOdd": false,
+            "isBig": true
+          },
+          {
+            "numbers": [
+              "03",
+              "06",
+              "07",
+              "01",
+              "08"
+            ],
+            "isOdd": true,
+            "isBig": true
+          }
+        ],
+        "CSSum": [
+          "11",
+          "10",
+          "8",
+          "6",
+          "7"
+        ]
+      },
+      {
+        "series": "3862977",
+        "content": [
+          {
+            "numbers": [
+              "06",
+              "10",
+              "01",
+              "02",
+              "09"
+            ],
+            "isOdd": false,
+            "isBig": true
+          },
+          {
+            "numbers": [
+              "07",
+              "02",
+              "06",
+              "04",
+              "05"
+            ],
+            "isOdd": false,
+            "isBig": false
+          },
+          {
+            "numbers": [
+              "01",
+              "10",
+              "04",
+              "07",
+              "02"
+            ],
+            "isOdd": false,
+            "isBig": false
+          },
+          {
+            "numbers": [
+              "10",
+              "08",
+              "09",
+              "07",
+              "02"
+            ],
+            "isOdd": false,
+            "isBig": true
+          },
+          {
+            "numbers": [
+              "05",
+              "10",
+              "01",
+              "07",
+              "04"
+            ],
+            "isOdd": true,
+            "isBig": false
+          },
+          {
+            "numbers": [
+              "02",
+              "03",
+              "04",
+              "06",
+              "10"
+            ],
+            "isOdd": false,
+            "isBig": false
+          },
+          {
+            "numbers": [
+              "04",
+              "06",
+              "08",
+              "01",
+              "07"
+            ],
+            "isOdd": false,
+            "isBig": true
+          },
+          {
+            "numbers": [
+              "05",
+              "09",
+              "02",
+              "08",
+              "04"
+            ],
+            "isOdd": false,
+            "isBig": false
+          },
+          {
+            "numbers": [
+              "04",
+              "10",
+              "07",
+              "05",
+              "03"
+            ],
+            "isOdd": true,
+            "isBig": false
+          },
+          {
+            "numbers": [
+              "03",
+              "06",
+              "07",
+              "01",
+              "08"
+            ],
+            "isOdd": true,
+            "isBig": true
+          }
+        ],
+        "CSSum": [
+          "8",
+          "6",
+          "7",
+          "11",
+          "12"
+        ]
+      },
+      {
+        "series": "3862976",
+        "content": [
+          {
+            "numbers": [
+              "06",
+              "01",
+              "05",
+              "09",
+              "04"
+            ],
+            "isOdd": true,
+            "isBig": false
+          },
+          {
+            "numbers": [
+              "07",
+              "02",
+              "06",
+              "08",
+              "05"
+            ],
+            "isOdd": false,
+            "isBig": true
+          },
+          {
+            "numbers": [
+              "01",
+              "10",
+              "05",
+              "07",
+              "02"
+            ],
+            "isOdd": true,
+            "isBig": false
+          },
+          {
+            "numbers": [
+              "03",
+              "10",
+              "08",
+              "07",
+              "02"
+            ],
+            "isOdd": false,
+            "isBig": true
+          },
+          {
+            "numbers": [
+              "05",
+              "10",
+              "01",
+              "09",
+              "04"
+            ],
+            "isOdd": true,
+            "isBig": false
+          },
+          {
+            "numbers": [
+              "02",
+              "03",
+              "04",
+              "06",
+              "10"
+            ],
+            "isOdd": false,
+            "isBig": false
+          },
+          {
+            "numbers": [
+              "04",
+              "06",
+              "08",
+              "01",
+              "07"
+            ],
+            "isOdd": false,
+            "isBig": true
+          },
+          {
+            "numbers": [
+              "01",
+              "05",
+              "09",
+              "10",
+              "08"
+            ],
+            "isOdd": true,
+            "isBig": true
+          },
+          {
+            "numbers": [
+              "04",
+              "10",
+              "08",
+              "06",
+              "03"
+            ],
+            "isOdd": false,
+            "isBig": true
+          },
+          {
+            "numbers": [
+              "03",
+              "07",
+              "02",
+              "01",
+              "08"
+            ],
+            "isOdd": true,
+            "isBig": false
+          }
+        ],
+        "CSSum": [
+          "11",
+          "12",
+          "7",
+          "8",
+          "9"
+        ]
+      },
+      {
+        "series": "3862975",
+        "content": [
+          {
+            "numbers": [
+              "06",
+              "01",
+              "10",
+              "09",
+              "04"
+            ],
+            "isOdd": false,
+            "isBig": true
+          },
+          {
+            "numbers": [
+              "07",
+              "02",
+              "06",
+              "08",
+              "05"
+            ],
+            "isOdd": false,
+            "isBig": true
+          },
+          {
+            "numbers": [
+              "01",
+              "10",
+              "05",
+              "03",
+              "02"
+            ],
+            "isOdd": true,
+            "isBig": false
+          },
+          {
+            "numbers": [
+              "10",
+              "08",
+              "09",
+              "07",
+              "02"
+            ],
+            "isOdd": false,
+            "isBig": true
+          },
+          {
+            "numbers": [
+              "05",
+              "10",
+              "01",
+              "09",
+              "04"
+            ],
+            "isOdd": true,
+            "isBig": false
+          },
+          {
+            "numbers": [
+              "02",
+              "03",
+              "04",
+              "06",
+              "10"
+            ],
+            "isOdd": false,
+            "isBig": false
+          },
+          {
+            "numbers": [
+              "04",
+              "06",
+              "08",
+              "01",
+              "07"
+            ],
+            "isOdd": false,
+            "isBig": true
+          },
+          {
+            "numbers": [
+              "01",
+              "05",
+              "09",
+              "10",
+              "08"
+            ],
+            "isOdd": true,
+            "isBig": true
+          },
+          {
+            "numbers": [
+              "04",
+              "08",
+              "07",
+              "06",
+              "03"
+            ],
+            "isOdd": false,
+            "isBig": true
+          },
+          {
+            "numbers": [
+              "03",
+              "07",
+              "02",
+              "01",
+              "08"
+            ],
+            "isOdd": true,
+            "isBig": false
+          }
+        ],
+        "CSSum": [
+          "12",
+          "11",
+          "8",
+          "9",
+          "6"
+        ]
+      },
+      {
+        "series": "3862974",
+        "content": [
+          {
+            "numbers": [
+              "01",
+              "10",
+              "05",
+              "09",
+              "04"
+            ],
+            "isOdd": true,
+            "isBig": false
+          },
+          {
+            "numbers": [
+              "07",
+              "06",
+              "09",
+              "01",
+              "05"
+            ],
+            "isOdd": true,
+            "isBig": true
+          },
+          {
+            "numbers": [
+              "10",
+              "05",
+              "04",
+              "03",
+              "02"
+            ],
+            "isOdd": false,
+            "isBig": false
+          },
+          {
+            "numbers": [
+              "03",
+              "10",
+              "08",
+              "07",
+              "02"
+            ],
+            "isOdd": false,
+            "isBig": true
+          },
+          {
+            "numbers": [
+              "05",
+              "01",
+              "02",
+              "09",
+              "04"
+            ],
+            "isOdd": true,
+            "isBig": false
+          },
+          {
+            "numbers": [
+              "02",
+              "04",
+              "07",
+              "06",
+              "10"
+            ],
+            "isOdd": false,
+            "isBig": true
+          },
+          {
+            "numbers": [
+              "04",
+              "06",
+              "08",
+              "09",
+              "01"
+            ],
+            "isOdd": false,
+            "isBig": true
+          },
+          {
+            "numbers": [
+              "01",
+              "05",
+              "02",
+              "08",
+              "04"
+            ],
+            "isOdd": false,
+            "isBig": false
+          },
+          {
+            "numbers": [
+              "04",
+              "10",
+              "08",
+              "06",
+              "03"
+            ],
+            "isOdd": false,
+            "isBig": true
+          },
+          {
+            "numbers": [
+              "03",
+              "07",
+              "02",
+              "10",
+              "01"
+            ],
+            "isOdd": true,
+            "isBig": false
+          }
+        ],
+        "CSSum": [
+          "10",
+          "11",
+          "6",
+          "14",
+          "15"
+        ]
+      },
+      {
+        "series": "3862973",
+        "content": [
+          {
+            "numbers": [
+              "06",
+              "01",
+              "10",
+              "09",
+              "04"
+            ],
+            "isOdd": false,
+            "isBig": true
+          },
+          {
+            "numbers": [
+              "07",
+              "02",
+              "06",
+              "01",
+              "05"
+            ],
+            "isOdd": true,
+            "isBig": false
+          },
+          {
+            "numbers": [
+              "01",
+              "10",
+              "05",
+              "03",
+              "02"
+            ],
+            "isOdd": true,
+            "isBig": false
+          },
+          {
+            "numbers": [
+              "03",
+              "10",
+              "08",
+              "07",
+              "02"
+            ],
+            "isOdd": false,
+            "isBig": true
+          },
+          {
+            "numbers": [
+              "05",
+              "10",
+              "01",
+              "09",
+              "04"
+            ],
+            "isOdd": true,
+            "isBig": false
+          },
+          {
+            "numbers": [
+              "02",
+              "04",
+              "03",
+              "06",
+              "10"
+            ],
+            "isOdd": false,
+            "isBig": false
+          },
+          {
+            "numbers": [
+              "06",
+              "08",
+              "10",
+              "01",
+              "07"
+            ],
+            "isOdd": false,
+            "isBig": true
+          },
+          {
+            "numbers": [
+              "05",
+              "02",
+              "06",
+              "08",
+              "04"
+            ],
+            "isOdd": false,
+            "isBig": false
+          },
+          {
+            "numbers": [
+              "04",
+              "10",
+              "07",
+              "06",
+              "03"
+            ],
+            "isOdd": false,
+            "isBig": true
+          },
+          {
+            "numbers": [
+              "03",
+              "07",
+              "04",
+              "01",
+              "08"
+            ],
+            "isOdd": true,
+            "isBig": false
+          }
+        ],
+        "CSSum": [
+          "11",
+          "10",
+          "6",
+          "7",
+          "8"
+        ]
+      },
+      {
+        "series": "3862972",
+        "content": [
+          {
+            "numbers": [
+              "06",
+              "01",
+              "05",
+              "09",
+              "04"
+            ],
+            "isOdd": true,
+            "isBig": false
+          },
+          {
+            "numbers": [
+              "07",
+              "02",
+              "06",
+              "10",
+              "05"
+            ],
+            "isOdd": false,
+            "isBig": true
+          },
+          {
+            "numbers": [
+              "01",
+              "10",
+              "05",
+              "03",
+              "02"
+            ],
+            "isOdd": true,
+            "isBig": false
+          },
+          {
+            "numbers": [
+              "03",
+              "10",
+              "09",
+              "07",
+              "02"
+            ],
+            "isOdd": true,
+            "isBig": true
+          },
+          {
+            "numbers": [
+              "05",
+              "10",
+              "01",
+              "09",
+              "04"
+            ],
+            "isOdd": true,
+            "isBig": false
+          },
+          {
+            "numbers": [
+              "04",
+              "03",
+              "07",
+              "06",
+              "10"
+            ],
+            "isOdd": false,
+            "isBig": true
+          },
+          {
+            "numbers": [
+              "04",
+              "06",
+              "08",
+              "01",
+              "07"
+            ],
+            "isOdd": false,
+            "isBig": true
+          },
+          {
+            "numbers": [
+              "01",
+              "02",
+              "06",
+              "08",
+              "04"
+            ],
+            "isOdd": false,
+            "isBig": false
+          },
+          {
+            "numbers": [
+              "10",
+              "07",
+              "08",
+              "06",
+              "03"
+            ],
+            "isOdd": false,
+            "isBig": true
+          },
+          {
+            "numbers": [
+              "03",
+              "04",
+              "02",
+              "01",
+              "08"
+            ],
+            "isOdd": false,
+            "isBig": false
+          }
+        ],
+        "CSSum": [
+          "11",
+          "7",
+          "8",
+          "10",
+          "6"
+        ]
+      }
+    ]
+  }
+}

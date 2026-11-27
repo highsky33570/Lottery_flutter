@@ -1,0 +1,609 @@
+{
+  "code": "HEL1011X5",
+  "collected_at": "2026-11-21T01:36:36.852321+00:00",
+  "response": {
+    "success": true,
+    "data": [
+      {
+        "series": null,
+        "content": [
+          {
+            "numbers": [
+              "09",
+              "11",
+              "01",
+              "08",
+              "06"
+            ],
+            "isOdd": true,
+            "isBig": true
+          },
+          {
+            "numbers": [
+              "01",
+              "03",
+              "06",
+              "08",
+              "11"
+            ],
+            "isOdd": true,
+            "isBig": true
+          },
+          {
+            "numbers": [
+              "02",
+              "03",
+              "10",
+              "09",
+              "01"
+            ],
+            "isOdd": true,
+            "isBig": false
+          },
+          {
+            "numbers": [
+              "08",
+              "04",
+              "02",
+              "01",
+              "09"
+            ],
+            "isOdd": false,
+            "isBig": false
+          },
+          {
+            "numbers": [
+              "11",
+              "04",
+              "10",
+              "09",
+              "03"
+            ],
+            "isOdd": true,
+            "isBig": true
+          }
+        ]
+      },
+      {
+        "series": "392212",
+        "content": [
+          {
+            "numbers": [
+              "04",
+              "09",
+              "01",
+              "08",
+              "06"
+            ],
+            "isOdd": false,
+            "isBig": true
+          },
+          {
+            "numbers": [
+              "01",
+              "03",
+              "07",
+              "08",
+              "11"
+            ],
+            "isOdd": true,
+            "isBig": true
+          },
+          {
+            "numbers": [
+              "02",
+              "03",
+              "10",
+              "09",
+              "01"
+            ],
+            "isOdd": true,
+            "isBig": false
+          },
+          {
+            "numbers": [
+              "08",
+              "04",
+              "02",
+              "01",
+              "09"
+            ],
+            "isOdd": false,
+            "isBig": false
+          },
+          {
+            "numbers": [
+              "11",
+              "04",
+              "02",
+              "09",
+              "03"
+            ],
+            "isOdd": true,
+            "isBig": false
+          }
+        ]
+      },
+      {
+        "series": "392211",
+        "content": [
+          {
+            "numbers": [
+              "04",
+              "09",
+              "11",
+              "08",
+              "06"
+            ],
+            "isOdd": false,
+            "isBig": true
+          },
+          {
+            "numbers": [
+              "01",
+              "03",
+              "07",
+              "08",
+              "11"
+            ],
+            "isOdd": true,
+            "isBig": true
+          },
+          {
+            "numbers": [
+              "02",
+              "03",
+              "10",
+              "09",
+              "01"
+            ],
+            "isOdd": true,
+            "isBig": false
+          },
+          {
+            "numbers": [
+              "08",
+              "04",
+              "02",
+              "07",
+              "09"
+            ],
+            "isOdd": false,
+            "isBig": true
+          },
+          {
+            "numbers": [
+              "11",
+              "04",
+              "10",
+              "09",
+              "03"
+            ],
+            "isOdd": true,
+            "isBig": true
+          }
+        ]
+      },
+      {
+        "series": "392210",
+        "content": [
+          {
+            "numbers": [
+              "04",
+              "09",
+              "11",
+              "08",
+              "06"
+            ],
+            "isOdd": false,
+            "isBig": true
+          },
+          {
+            "numbers": [
+              "01",
+              "03",
+              "06",
+              "10",
+              "11"
+            ],
+            "isOdd": true,
+            "isBig": true
+          },
+          {
+            "numbers": [
+              "02",
+              "03",
+              "10",
+              "09",
+              "01"
+            ],
+            "isOdd": true,
+            "isBig": false
+          },
+          {
+            "numbers": [
+              "08",
+              "04",
+              "02",
+              "09",
+              "01"
+            ],
+            "isOdd": false,
+            "isBig": false
+          },
+          {
+            "numbers": [
+              "11",
+              "10",
+              "02",
+              "09",
+              "03"
+            ],
+            "isOdd": true,
+            "isBig": true
+          }
+        ]
+      },
+      {
+        "series": "392209",
+        "content": [
+          {
+            "numbers": [
+              "09",
+              "11",
+              "01",
+              "08",
+              "06"
+            ],
+            "isOdd": true,
+            "isBig": true
+          },
+          {
+            "numbers": [
+              "01",
+              "03",
+              "06",
+              "10",
+              "11"
+            ],
+            "isOdd": true,
+            "isBig": true
+          },
+          {
+            "numbers": [
+              "02",
+              "03",
+              "10",
+              "09",
+              "01"
+            ],
+            "isOdd": true,
+            "isBig": false
+          },
+          {
+            "numbers": [
+              "08",
+              "04",
+              "02",
+              "11",
+              "01"
+            ],
+            "isOdd": false,
+            "isBig": false
+          },
+          {
+            "numbers": [
+              "11",
+              "04",
+              "02",
+              "09",
+              "03"
+            ],
+            "isOdd": true,
+            "isBig": false
+          }
+        ]
+      },
+      {
+        "series": "392208",
+        "content": [
+          {
+            "numbers": [
+              "04",
+              "11",
+              "01",
+              "08",
+              "06"
+            ],
+            "isOdd": false,
+            "isBig": true
+          },
+          {
+            "numbers": [
+              "01",
+              "06",
+              "07",
+              "05",
+              "11"
+            ],
+            "isOdd": true,
+            "isBig": true
+          },
+          {
+            "numbers": [
+              "02",
+              "03",
+              "10",
+              "09",
+              "01"
+            ],
+            "isOdd": true,
+            "isBig": false
+          },
+          {
+            "numbers": [
+              "04",
+              "02",
+              "03",
+              "01",
+              "09"
+            ],
+            "isOdd": true,
+            "isBig": false
+          },
+          {
+            "numbers": [
+              "11",
+              "04",
+              "10",
+              "09",
+              "03"
+            ],
+            "isOdd": true,
+            "isBig": true
+          }
+        ]
+      },
+      {
+        "series": "392207",
+        "content": [
+          {
+            "numbers": [
+              "04",
+              "11",
+              "01",
+              "08",
+              "06"
+            ],
+            "isOdd": false,
+            "isBig": true
+          },
+          {
+            "numbers": [
+              "03",
+              "06",
+              "07",
+              "05",
+              "11"
+            ],
+            "isOdd": true,
+            "isBig": true
+          },
+          {
+            "numbers": [
+              "02",
+              "03",
+              "10",
+              "09",
+              "01"
+            ],
+            "isOdd": true,
+            "isBig": false
+          },
+          {
+            "numbers": [
+              "04",
+              "08",
+              "02",
+              "01",
+              "09"
+            ],
+            "isOdd": false,
+            "isBig": false
+          },
+          {
+            "numbers": [
+              "11",
+              "04",
+              "10",
+              "09",
+              "03"
+            ],
+            "isOdd": true,
+            "isBig": true
+          }
+        ]
+      },
+      {
+        "series": "392206",
+        "content": [
+          {
+            "numbers": [
+              "04",
+              "11",
+              "09",
+              "08",
+              "06"
+            ],
+            "isOdd": false,
+            "isBig": true
+          },
+          {
+            "numbers": [
+              "01",
+              "03",
+              "06",
+              "10",
+              "05"
+            ],
+            "isOdd": true,
+            "isBig": false
+          },
+          {
+            "numbers": [
+              "02",
+              "03",
+              "10",
+              "09",
+              "06"
+            ],
+            "isOdd": false,
+            "isBig": true
+          },
+          {
+            "numbers": [
+              "04",
+              "08",
+              "02",
+              "01",
+              "09"
+            ],
+            "isOdd": false,
+            "isBig": false
+          },
+          {
+            "numbers": [
+              "11",
+              "04",
+              "08",
+              "09",
+              "03"
+            ],
+            "isOdd": true,
+            "isBig": true
+          }
+        ]
+      },
+      {
+        "series": "392205",
+        "content": [
+          {
+            "numbers": [
+              "04",
+              "11",
+              "09",
+              "08",
+              "06"
+            ],
+            "isOdd": false,
+            "isBig": true
+          },
+          {
+            "numbers": [
+              "01",
+              "03",
+              "06",
+              "05",
+              "11"
+            ],
+            "isOdd": true,
+            "isBig": false
+          },
+          {
+            "numbers": [
+              "03",
+              "10",
+              "08",
+              "06",
+              "01"
+            ],
+            "isOdd": false,
+            "isBig": true
+          },
+          {
+            "numbers": [
+              "08",
+              "02",
+              "03",
+              "01",
+              "09"
+            ],
+            "isOdd": true,
+            "isBig": false
+          },
+          {
+            "numbers": [
+              "11",
+              "04",
+              "08",
+              "09",
+              "03"
+            ],
+            "isOdd": true,
+            "isBig": true
+          }
+        ]
+      },
+      {
+        "series": "392204",
+        "content": [
+          {
+            "numbers": [
+              "04",
+              "11",
+              "09",
+              "08",
+              "06"
+            ],
+            "isOdd": false,
+            "isBig": true
+          },
+          {
+            "numbers": [
+              "01",
+              "03",
+              "06",
+              "10",
+              "11"
+            ],
+            "isOdd": true,
+            "isBig": true
+          },
+          {
+            "numbers": [
+              "02",
+              "03",
+              "10",
+              "06",
+              "01"
+            ],
+            "isOdd": false,
+            "isBig": false
+          },
+          {
+            "numbers": [
+              "08",
+              "02",
+              "03",
+              "01",
+              "09"
+            ],
+            "isOdd": true,
+            "isBig": false
+          },
+          {
+            "numbers": [
+              "04",
+              "08",
+              "10",
+              "09",
+              "03"
+            ],
+            "isOdd": false,
+            "isBig": true
+          }
+        ]
+      }
+    ]
+  }
+}

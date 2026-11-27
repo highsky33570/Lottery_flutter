@@ -1,0 +1,24 @@
+{% extends "base.html" %}
+{% block content %}
+<div class="panel">
+  <form method="post">
+    <div class="form-grid">
+      <div><label>Code</label><input value="{{ game.code }}" disabled/></div>
+      <div><label>名称</label><input name="name" value="{{ game.name }}"/></div>
+      <div><label>简称</label><input name="short_name" value="{{ game.short_name or '' }}"/></div>
+      <div><label>类型</label><input name="type" value="{{ game.type or '' }}"/></div>
+      <div><label>开奖说明</label><input name="schedule_hint" value="{{ game.schedule_hint or '' }}"/></div>
+      <div><label>图标 URL</label><input name="icon" value="{{ game.icon or '' }}"/></div>
+    </div>
+    <div class="row" style="margin-top:12px">
+      <label><input type="checkbox" name="is_national" {% if game.is_national %}checked{% endif %}/> 全国彩</label>
+      <label><input type="checkbox" name="is_featured" {% if game.is_featured %}checked{% endif %}/> 首页推荐</label>
+      <label><input type="checkbox" name="enabled" {% if game.enabled %}checked{% endif %}/> 启用</label>
+    </div>
+    <div class="row" style="margin-top:14px">
+      <button class="btn" type="submit">保存</button>
+      <a class="btn secondary" href="/admin/games">返回</a>
+    </div>
+  </form>
+</div>
+{% endblock %}

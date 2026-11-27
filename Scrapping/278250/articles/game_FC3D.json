@@ -1,0 +1,299 @@
+{
+  "code": "FC3D",
+  "collected_at": "2026-11-21T01:36:21.469210+00:00",
+  "response": {
+    "success": true,
+    "data": [
+      {
+        "id": 1789,
+        "title": "福彩3D之号码差值投注法则",
+        "createdAt": "2018-05-30T06:51:45.000Z",
+        "game": {
+          "code": "FC3D",
+          "name": "福彩3D",
+          "type": "DPC"
+        }
+      },
+      {
+        "id": 1788,
+        "title": "福彩3D之跨度的余数选择法",
+        "createdAt": "2018-05-30T06:51:42.000Z",
+        "game": {
+          "code": "FC3D",
+          "name": "福彩3D",
+          "type": "DPC"
+        }
+      },
+      {
+        "id": 1787,
+        "title": "福彩3D技巧之巧用数值定组六复式",
+        "createdAt": "2018-05-30T06:36:07.000Z",
+        "game": {
+          "code": "FC3D",
+          "name": "福彩3D",
+          "type": "DPC"
+        }
+      },
+      {
+        "id": 1784,
+        "title": "福彩3D投注技巧之组三细分法",
+        "createdAt": "2018-05-30T06:36:06.000Z",
+        "game": {
+          "code": "FC3D",
+          "name": "福彩3D",
+          "type": "DPC"
+        }
+      },
+      {
+        "id": 1783,
+        "title": "福彩3D技巧之对形态的不同观点",
+        "createdAt": "2018-05-30T06:36:06.000Z",
+        "game": {
+          "code": "FC3D",
+          "name": "福彩3D",
+          "type": "DPC"
+        }
+      },
+      {
+        "id": 1782,
+        "title": "福彩3D技巧之杀和尾技巧",
+        "createdAt": "2018-05-30T06:36:05.000Z",
+        "game": {
+          "code": "FC3D",
+          "name": "福彩3D",
+          "type": "DPC"
+        }
+      },
+      {
+        "id": 1781,
+        "title": "福彩3D技巧之大小奇偶选号",
+        "createdAt": "2018-05-30T06:36:05.000Z",
+        "game": {
+          "code": "FC3D",
+          "name": "福彩3D",
+          "type": "DPC"
+        }
+      },
+      {
+        "id": 1780,
+        "title": "福彩3D技巧之妙用奇偶数法",
+        "createdAt": "2018-05-30T06:36:05.000Z",
+        "game": {
+          "code": "FC3D",
+          "name": "福彩3D",
+          "type": "DPC"
+        }
+      },
+      {
+        "id": 1768,
+        "title": "福彩3D选号技巧之断路法",
+        "createdAt": "2018-05-30T06:36:01.000Z",
+        "game": {
+          "code": "FC3D",
+          "name": "福彩3D",
+          "type": "DPC"
+        }
+      },
+      {
+        "id": 1767,
+        "title": "五行相生相克 福彩3D赢钱心得",
+        "createdAt": "2018-05-30T06:36:01.000Z",
+        "game": {
+          "code": "FC3D",
+          "name": "福彩3D",
+          "type": "DPC"
+        }
+      },
+      {
+        "id": 1766,
+        "title": "福彩3D技巧之选号诀窍（六法解析）",
+        "createdAt": "2018-05-30T06:36:01.000Z",
+        "game": {
+          "code": "FC3D",
+          "name": "福彩3D",
+          "type": "DPC"
+        }
+      },
+      {
+        "id": 1762,
+        "title": "福彩3D利用五星法选号准断组选3",
+        "createdAt": "2018-05-30T06:36:00.000Z",
+        "game": {
+          "code": "FC3D",
+          "name": "福彩3D",
+          "type": "DPC"
+        }
+      },
+      {
+        "id": 1765,
+        "title": "超实用：教你如何运用福彩3D和值投注方法！",
+        "createdAt": "2018-05-30T06:36:00.000Z",
+        "game": {
+          "code": "FC3D",
+          "name": "福彩3D",
+          "type": "DPC"
+        }
+      },
+      {
+        "id": 1764,
+        "title": "福彩3D专家必备技：胆拖投注方法",
+        "createdAt": "2018-05-30T06:36:00.000Z",
+        "game": {
+          "code": "FC3D",
+          "name": "福彩3D",
+          "type": "DPC"
+        }
+      },
+      {
+        "id": 1763,
+        "title": "福彩3D守号必备新技巧",
+        "createdAt": "2018-05-30T06:36:00.000Z",
+        "game": {
+          "code": "FC3D",
+          "name": "福彩3D",
+          "type": "DPC"
+        }
+      },
+      {
+        "id": 1761,
+        "title": "福彩3D投注技巧 教你4种守号方法",
+        "createdAt": "2018-05-30T06:35:59.000Z",
+        "game": {
+          "code": "FC3D",
+          "name": "福彩3D",
+          "type": "DPC"
+        }
+      },
+      {
+        "id": 1760,
+        "title": "福彩3D投注技巧之巧捉重码",
+        "createdAt": "2018-05-30T06:35:59.000Z",
+        "game": {
+          "code": "FC3D",
+          "name": "福彩3D",
+          "type": "DPC"
+        }
+      },
+      {
+        "id": 1759,
+        "title": "福彩3D选号技巧，杀号技巧大全",
+        "createdAt": "2018-05-30T06:35:59.000Z",
+        "game": {
+          "code": "FC3D",
+          "name": "福彩3D",
+          "type": "DPC"
+        }
+      },
+      {
+        "id": 1758,
+        "title": "福彩3D投注技巧 大小单双关系",
+        "createdAt": "2018-05-30T06:35:58.000Z",
+        "game": {
+          "code": "FC3D",
+          "name": "福彩3D",
+          "type": "DPC"
+        }
+      },
+      {
+        "id": 1757,
+        "title": "福彩3D投注技巧 四步缩小法",
+        "createdAt": "2018-05-30T06:35:58.000Z",
+        "game": {
+          "code": "FC3D",
+          "name": "福彩3D",
+          "type": "DPC"
+        }
+      },
+      {
+        "id": 1756,
+        "title": "福彩3D如何更好精准捕捉豹子号",
+        "createdAt": "2018-05-30T06:35:58.000Z",
+        "game": {
+          "code": "FC3D",
+          "name": "福彩3D",
+          "type": "DPC"
+        }
+      },
+      {
+        "id": 1755,
+        "title": "福彩3D实战技巧：关注全双和全单",
+        "createdAt": "2018-05-30T06:35:57.000Z",
+        "game": {
+          "code": "FC3D",
+          "name": "福彩3D",
+          "type": "DPC"
+        }
+      },
+      {
+        "id": 1754,
+        "title": "福彩3D技巧：邻位差值圈定组选",
+        "createdAt": "2018-05-30T06:35:57.000Z",
+        "game": {
+          "code": "FC3D",
+          "name": "福彩3D",
+          "type": "DPC"
+        }
+      },
+      {
+        "id": 1753,
+        "title": "福彩3D追冷和值选对时机技巧",
+        "createdAt": "2018-05-30T06:35:57.000Z",
+        "game": {
+          "code": "FC3D",
+          "name": "福彩3D",
+          "type": "DPC"
+        }
+      },
+      {
+        "id": 1752,
+        "title": "福彩3D八层剥皮选号法",
+        "createdAt": "2018-05-30T06:35:57.000Z",
+        "game": {
+          "code": "FC3D",
+          "name": "福彩3D",
+          "type": "DPC"
+        }
+      },
+      {
+        "id": 1751,
+        "title": "福彩3D技巧：盯住同路码的群出机会",
+        "createdAt": "2018-05-30T06:35:56.000Z",
+        "game": {
+          "code": "FC3D",
+          "name": "福彩3D",
+          "type": "DPC"
+        }
+      },
+      {
+        "id": 1750,
+        "title": "福彩3D技巧： 从“01”4连出说起",
+        "createdAt": "2018-05-30T06:35:56.000Z",
+        "game": {
+          "code": "FC3D",
+          "name": "福彩3D",
+          "type": "DPC"
+        }
+      },
+      {
+        "id": 1749,
+        "title": "福彩3D选号技巧：核心和值4分考",
+        "createdAt": "2018-05-30T06:35:56.000Z",
+        "game": {
+          "code": "FC3D",
+          "name": "福彩3D",
+          "type": "DPC"
+        }
+      },
+      {
+        "id": 1748,
+        "title": "福彩3D技巧:一胆配大小",
+        "createdAt": "2018-05-30T06:35:55.000Z",
+        "game": {
+          "code": "FC3D",
+          "name": "福彩3D",
+          "type": "DPC"
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,45 @@
+{% extends "base.html" %}
+{% block content %}
+<div class="panel">
+  <form method="get" class="row">
+    <select name="code" required style="max-width:240px">
+      {% for g in games %}
+      <option value="{{ g.code }}" {% if code==g.code %}selected{% endif %}>{{ g.short_name or g.name }} ({{ g.code }})</option>
+      {% endfor %}
+    </select>
+    <button class="btn" type="submit">查看</button>
+  </form>
+</div>
+{% if code %}
+<div class="panel">
+  <div class="row" style="justify-content:space-between;margin-bottom:10px">
+    <strong>{{ code }} 历史 · {{ rows|length }} 条</strong>
+  </div>
+  <form method="post" action="/admin/history/add" class="form-grid" style="margin-bottom:14px">
+    <input type="hidden" name="code" value="{{ code }}"/>
+    <div><label>期号</label><input name="series" required/></div>
+    <div><label>号码</label><input name="numbers" required placeholder="05,09,13,..."/></div>
+    <div><label>时间</label><input name="win_time"/></div>
+    <div style="align-self:end"><button class="btn" type="submit">新增一期</button></div>
+  </form>
+  <table>
+    <thead><tr><th>期号</th><th>号码</th><th>时间</th><th>最新</th><th></th></tr></thead>
+    <tbody>
+    {% for d in rows %}
+      <tr>
+        <td>{{ d.series }}</td>
+        <td>{{ d.numbers }}</td>
+        <td>{{ d.win_time or '-' }}</td>
+        <td>{% if d.is_latest %}<span class="tag">是</span>{% endif %}</td>
+        <td>
+          <form method="post" action="/admin/history/{{ d.id }}/delete" style="display:inline" onsubmit="return confirm('删除?')">
+            <button class="btn ghost" type="submit">删</button>
+          </form>
+        </td>
+      </tr>
+    {% endfor %}
+    </tbody>
+  </table>
+</div>
+{% endif %}
+{% endblock %}

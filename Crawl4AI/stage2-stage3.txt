@@ -1,0 +1,270 @@
+                    "title": extract_title(html),
+                    "html_file": html_file,
+                    "html_length": len(html),
+                    "detail_urls_found": len(discovered_details),
+                    "show_urls_queued": newly_queued,
+                },
+            )
+
+            completed_urls.add(url)
+
+            save_state(
+                completed_urls,
+                detail_urls,
+                play_urls,
+            )
+
+            print(
+                f"[SHOW OK] "
+                f"found={len(discovered_details)} "
+                f"new_show_urls={newly_queued} "
+                f"total_details={len(detail_urls)}"
+            )
+
+            await asyncio.sleep(REQUEST_DELAY)
+
+
+        # ----------------------------------------------------
+        # PHASE 2
+        # Crawl every discovered video detail page
+        # ----------------------------------------------------
+
+        print()
+        print("PHASE 2: VIDEO DETAILS")
+        print()
+
+        detail_list = sorted(detail_urls)
+
+        for index, url in enumerate(
+            detail_list,
+            start=1,
+        ):
+
+            print(
+                f"[DETAIL {index}/{len(detail_list)}]"
+            )
+
+            if url in completed_urls:
+                print(f"[SKIP] {url}")
+                continue
+
+            result = await fetch_page(
+                crawler,
+                url,
+                run_config,
+            )
+
+            if not result:
+                continue
+
+            html = result.html or ""
+
+            html_file = save_html(
+                url,
+                html,
+            )
+
+            vod_id = extract_vod_id(url)
+
+            posters = extract_poster_urls(html)
+
+            discovered_plays = extract_play_urls(html)
+
+            for play_url in discovered_plays:
+                play_urls.add(play_url)
+
+            video_record = {
+                "vod_id": vod_id,
+                "url": url,
+                "title": extract_title(html),
+                "description": extract_meta_description(html),
+                "poster_urls": posters,
+                "play_urls": discovered_plays,
+                "metadata": extract_basic_metadata(html),
+                "html_file": html_file,
+                "collected_at": now_iso(),
+            }
+
+            append_jsonl(
+                VIDEOS_FILE,
+                video_record,
+            )
+
+            append_jsonl(
+                MANIFEST_FILE,
+                {
+                    "timestamp": now_iso(),
+                    "type": "detail",
+                    "url": url,
+                    "vod_id": vod_id,
+                    "html_file": html_file,
+                    "play_urls_found": len(
+                        discovered_plays
+                    ),
+                    "poster_urls_found": len(posters),
+                },
+            )
+
+            completed_urls.add(url)
+
+            save_state(
+                completed_urls,
+                detail_urls,
+                play_urls,
+            )
+
+            print(
+                f"[DETAIL OK] "
+                f"id={vod_id} "
+                f"plays={len(discovered_plays)} "
+                f"posters={len(posters)} "
+                f"total_plays={len(play_urls)}"
+            )
+
+            await asyncio.sleep(REQUEST_DELAY)
+
+        # ----------------------------------------------------
+        # PHASE 3
+        # Crawl play pages and extract playback references
+        # ----------------------------------------------------
+
+        print()
+        print("PHASE 3: PLAY PAGES")
+        print()
+
+        play_list = sorted(play_urls)
+
+        for index, url in enumerate(
+            play_list,
+            start=1,
+        ):
+
+            print(
+                f"[PLAY {index}/{len(play_list)}]"
+            )
+
+            if url in completed_urls:
+                print(f"[SKIP] {url}")
+                continue
+
+            result = await fetch_page(
+                crawler,
+                url,
+                run_config,
+            )
+
+            if not result:
+                continue
+
+            html = result.html or ""
+
+            html_file = save_html(
+                url,
+                html,
+            )
+
+            vod_id, sid, nid = extract_sid_nid(url)
+
+            player = extract_player_data(html)
+
+            stream_url = None
+            player_from = None
+            player_server = None
+
+            if player:
+                stream_url = player.get("url")
+                player_from = player.get("from")
+                player_server = player.get("server")
+
+            episode_record = {
+                "vod_id": vod_id,
+                "sid": sid,
+                "nid": nid,
+                "name": extract_episode_name(html),
+                "play_url": url,
+                "stream_url": stream_url,
+                "player": player_from,
+                "server": player_server,
+                "player_data": player,
+                "html_file": html_file,
+                "collected_at": now_iso(),
+            }
+
+            append_jsonl(
+                EPISODES_FILE,
+                episode_record,
+            )
+
+            append_jsonl(
+                MANIFEST_FILE,
+                {
+                    "timestamp": now_iso(),
+                    "type": "play",
+                    "url": url,
+                    "vod_id": vod_id,
+                    "sid": sid,
+                    "nid": nid,
+                    "stream_url_found": bool(
+                        stream_url
+                    ),
+                    "html_file": html_file,
+                },
+            )
+
+            completed_urls.add(url)
+
+            save_state(
+                completed_urls,
+                detail_urls,
+                play_urls,
+            )
+
+            if stream_url:
+                print(
+                    f"[PLAY OK] "
+                    f"id={vod_id} "
+                    f"sid={sid} "
+                    f"nid={nid} "
+                    f"stream=YES"
+                )
+            else:
+                print(
+                    f"[PLAY WARNING] "
+                    f"id={vod_id} "
+                    f"sid={sid} "
+                    f"nid={nid} "
+                    f"stream=NOT FOUND"
+                )
+
+            await asyncio.sleep(REQUEST_DELAY)
+
+    # --------------------------------------------------------
+    # FINISHED
+    # --------------------------------------------------------
+
+    save_state(
+        completed_urls,
+        detail_urls,
+        play_urls,
+    )
+
+    print()
+    print("=" * 70)
+    print("CRAWL FINISHED")
+    print("=" * 70)
+    print(f"Completed URLs : {len(completed_urls)}")
+    print(f"Video details  : {len(detail_urls)}")
+    print(f"Play pages     : {len(play_urls)}")
+    print()
+    print(f"Categories : {CATEGORIES_FILE}")
+    print(f"Videos     : {VIDEOS_FILE}")
+    print(f"Episodes   : {EPISODES_FILE}")
+    print(f"Manifest   : {MANIFEST_FILE}")
+    print(f"Failures   : {FAILED_FILE}")
+    print(f"State      : {STATE_FILE}")
+    print(f"HTML       : {HTML_DIR}")
+    print("=" * 70)
+
+
+if __name__ == "__main__":
+    asyncio.run(main())

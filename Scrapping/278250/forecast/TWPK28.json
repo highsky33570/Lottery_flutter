@@ -1,0 +1,169 @@
+{
+  "code": "TWPK28",
+  "collected_at": "2026-11-18T22:35:55.081468+00:00",
+  "response": {
+    "success": true,
+    "data": [
+      {
+        "series": null,
+        "content": [
+          {
+            "numbers": [
+              "17",
+              "11",
+              "14",
+              "16",
+              "21"
+            ],
+            "isOdd": true,
+            "isBig": true
+          }
+        ]
+      },
+      {
+        "series": "115065366",
+        "content": [
+          {
+            "numbers": [
+              "17",
+              "11",
+              "12",
+              "16",
+              "21"
+            ],
+            "isOdd": true,
+            "isBig": true
+          }
+        ]
+      },
+      {
+        "series": "115065365",
+        "content": [
+          {
+            "numbers": [
+              "17",
+              "11",
+              "12",
+              "21",
+              "7"
+            ],
+            "isOdd": true,
+            "isBig": false
+          }
+        ]
+      },
+      {
+        "series": "115065364",
+        "content": [
+          {
+            "numbers": [
+              "17",
+              "14",
+              "9",
+              "21",
+              "7"
+            ],
+            "isOdd": true,
+            "isBig": true
+          }
+        ]
+      },
+      {
+        "series": "115065363",
+        "content": [
+          {
+            "numbers": [
+              "17",
+              "12",
+              "9",
+              "16",
+              "21"
+            ],
+            "isOdd": true,
+            "isBig": true
+          }
+        ]
+      },
+      {
+        "series": "115065362",
+        "content": [
+          {
+            "numbers": [
+              "17",
+              "12",
+              "9",
+              "16",
+              "21"
+            ],
+            "isOdd": true,
+            "isBig": true
+          }
+        ]
+      },
+      {
+        "series": "115065361",
+        "content": [
+          {
+            "numbers": [
+              "17",
+              "12",
+              "14",
+              "7",
+              "10"
+            ],
+            "isOdd": false,
+            "isBig": false
+          }
+        ]
+      },
+      {
+        "series": "115065360",
+        "content": [
+          {
+            "numbers": [
+              "11",
+              "12",
+              "14",
+              "21",
+              "7"
+            ],
+            "isOdd": true,
+            "isBig": false
+          }
+        ]
+      },
+      {
+        "series": "115065359",
+        "content": [
+          {
+            "numbers": [
+              "17",
+              "11",
+              "14",
+              "10",
+              "7"
+            ],
+            "isOdd": true,
+            "isBig": false
+          }
+        ]
+      },
+      {
+        "series": "115065358",
+        "content": [
+          {
+            "numbers": [
+              "17",
+              "14",
+              "12",
+              "10",
+              "21"
+            ],
+            "isOdd": false,
+            "isBig": true
+          }
+        ]
+      }
+    ]
+  }
+}

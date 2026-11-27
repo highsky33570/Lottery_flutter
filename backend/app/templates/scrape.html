@@ -1,0 +1,71 @@
+{% extends "base.html" %}
+{% block content %}
+<div class="panel">
+  <h3 style="margin-top:0">定时设置</h3>
+  <p class="muted">
+    最新同步默认 <strong>1 秒</strong>（近实时；六合彩 / 高频彩优先）。
+    全量 Crawl4AI（含历史）很重，默认 <strong>24 小时</strong>，也可设 0 仅手动。
+    后台登录：用户名/密码见环境变量 <code>CNLOTTERY_ADMIN_USERNAME</code> / <code>CNLOTTERY_ADMIN_PASSWORD</code>（默认 admin / admin123）。
+  </p>
+  <form method="post" action="/admin/scrape/settings">
+    <div class="form-grid">
+      <div>
+        <label>启用自动爬取</label>
+        <select name="enabled">
+          <option value="1" {% if scrape.enabled %}selected{% endif %}>开启</option>
+          <option value="0" {% if not scrape.enabled %}selected{% endif %}>关闭</option>
+        </select>
+      </div>
+      <div><label>最新同步间隔（秒，最少 1）</label><input type="number" name="interval_seconds" value="{{ scrape.interval_seconds or 1 }}" min="1" max="3600"/></div>
+      <div><label>全量爬取间隔（小时，0=仅手动）</label><input type="number" name="full_crawl_hours" value="{{ scrape.full_crawl_hours }}" min="0"/></div>
+      <div>
+        <label>最新同步范围</label>
+        <select name="sync_scope">
+          <option value="all" {% if (scrape.sync_scope or 'all') == 'all' %}selected{% endif %}>全部启用彩种</option>
+          <option value="national" {% if scrape.sync_scope == 'national' %}selected{% endif %}>仅全国彩 / 重点</option>
+          <option value="custom" {% if scrape.sync_scope == 'custom' %}selected{% endif %}>自定义代码列表</option>
+        </select>
+      </div>
+      <div style="grid-column:1/-1">
+        <label>自定义代码（逗号分隔，仅「自定义」时生效）</label>
+        <input type="text" name="sync_codes" value="{{ scrape.sync_codes or '' }}"
+               placeholder="FCSSQ,CJDLT,FC3D,TCP3P5,QXC,FCKL8"/>
+      </div>
+    </div>
+    <div class="row" style="margin-top:12px"><button class="btn" type="submit">保存并重排定时</button></div>
+  </form>
+  <p class="muted" style="margin-top:10px">
+    Crawl4AI 脚本: <code>{{ crawl_script }}</code><br/>
+    落盘目录: <code>{{ scrape_root }}</code>
+  </p>
+</div>
+<div class="panel">
+  <strong>立即执行</strong>
+  <div class="row" style="margin-top:10px">
+    <form method="post" action="/admin/scrape/run/latest"><button class="btn" type="submit">同步最新 (278250 API)</button></form>
+    <form method="post" action="/admin/scrape/run/ingest"><button class="btn secondary" type="submit">仅入库 (读磁盘/fixtures)</button></form>
+    <form method="post" action="/admin/scrape/run/full" onsubmit="return confirm('全量爬取可能很久，确认?')"><button class="btn ghost" type="submit">全量 Crawl4AI</button></form>
+    <form method="post" action="/admin/scrape/seed"><button class="btn secondary" type="submit">从 Flutter fixtures 初始化</button></form>
+  </div>
+  <p class="muted">状态: {{ scrape.last_status or '-' }}</p>
+  {% if scrape.last_error %}<pre class="status-err" style="white-space:pre-wrap;font-size:12px">{{ scrape.last_error[:1200] }}</pre>{% endif %}
+</div>
+<div class="panel">
+  <strong>任务历史</strong>
+  <table>
+    <thead><tr><th>ID</th><th>类型</th><th>状态</th><th>开始</th><th>结束</th><th>消息</th></tr></thead>
+    <tbody>
+    {% for j in jobs %}
+      <tr>
+        <td>{{ j.id }}</td>
+        <td>{{ j.kind }}</td>
+        <td class="{{ 'status-ok' if j.status=='ok' else ('status-err' if j.status=='error' else '') }}">{{ j.status }}</td>
+        <td>{{ j.started_at or '-' }}</td>
+        <td>{{ j.finished_at or '-' }}</td>
+        <td class="muted">{{ (j.message or '')[:160] }}</td>
+      </tr>
+    {% endfor %}
+    </tbody>
+  </table>
+</div>
+{% endblock %}

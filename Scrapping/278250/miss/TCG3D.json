@@ -1,0 +1,419 @@
+{
+  "code": "TCG3D",
+  "collected_at": "2026-11-18T22:35:28.107805+00:00",
+  "response": {
+    "success": true,
+    "data": {
+      "1": {
+        "0": {
+          "appear": 0,
+          "nowMiss": 0,
+          "todayMiss": 0,
+          "weekMiss": 0,
+          "monthMiss": 0,
+          "maxMiss": 0
+        },
+        "1": {
+          "appear": 0,
+          "nowMiss": 0,
+          "todayMiss": 0,
+          "weekMiss": 0,
+          "monthMiss": 0,
+          "maxMiss": 0
+        },
+        "2": {
+          "appear": 0,
+          "nowMiss": 0,
+          "todayMiss": 0,
+          "weekMiss": 0,
+          "monthMiss": 0,
+          "maxMiss": 0
+        },
+        "3": {
+          "appear": 0,
+          "nowMiss": 0,
+          "todayMiss": 0,
+          "weekMiss": 0,
+          "monthMiss": 0,
+          "maxMiss": 0
+        },
+        "4": {
+          "appear": 0,
+          "nowMiss": 0,
+          "todayMiss": 0,
+          "weekMiss": 0,
+          "monthMiss": 0,
+          "maxMiss": 0
+        },
+        "5": {
+          "appear": 0,
+          "nowMiss": 0,
+          "todayMiss": 0,
+          "weekMiss": 0,
+          "monthMiss": 0,
+          "maxMiss": 0
+        },
+        "6": {
+          "appear": 0,
+          "nowMiss": 0,
+          "todayMiss": 0,
+          "weekMiss": 0,
+          "monthMiss": 0,
+          "maxMiss": 0
+        },
+        "7": {
+          "appear": 0,
+          "nowMiss": 0,
+          "todayMiss": 0,
+          "weekMiss": 0,
+          "monthMiss": 0,
+          "maxMiss": 0
+        },
+        "8": {
+          "appear": 0,
+          "nowMiss": 0,
+          "todayMiss": 0,
+          "weekMiss": 0,
+          "monthMiss": 0,
+          "maxMiss": 0
+        },
+        "9": {
+          "appear": 0,
+          "nowMiss": 0,
+          "todayMiss": 0,
+          "weekMiss": 0,
+          "monthMiss": 0,
+          "maxMiss": 0
+        }
+      },
+      "2": {
+        "0": {
+          "appear": 0,
+          "nowMiss": 0,
+          "todayMiss": 0,
+          "weekMiss": 0,
+          "monthMiss": 0,
+          "maxMiss": 0
+        },
+        "1": {
+          "appear": 0,
+          "nowMiss": 0,
+          "todayMiss": 0,
+          "weekMiss": 0,
+          "monthMiss": 0,
+          "maxMiss": 0
+        },
+        "2": {
+          "appear": 0,
+          "nowMiss": 0,
+          "todayMiss": 0,
+          "weekMiss": 0,
+          "monthMiss": 0,
+          "maxMiss": 0
+        },
+        "3": {
+          "appear": 0,
+          "nowMiss": 0,
+          "todayMiss": 0,
+          "weekMiss": 0,
+          "monthMiss": 0,
+          "maxMiss": 0
+        },
+        "4": {
+          "appear": 0,
+          "nowMiss": 0,
+          "todayMiss": 0,
+          "weekMiss": 0,
+          "monthMiss": 0,
+          "maxMiss": 0
+        },
+        "5": {
+          "appear": 0,
+          "nowMiss": 0,
+          "todayMiss": 0,
+          "weekMiss": 0,
+          "monthMiss": 0,
+          "maxMiss": 0
+        },
+        "6": {
+          "appear": 0,
+          "nowMiss": 0,
+          "todayMiss": 0,
+          "weekMiss": 0,
+          "monthMiss": 0,
+          "maxMiss": 0
+        },
+        "7": {
+          "appear": 0,
+          "nowMiss": 0,
+          "todayMiss": 0,
+          "weekMiss": 0,
+          "monthMiss": 0,
+          "maxMiss": 0
+        },
+        "8": {
+          "appear": 0,
+          "nowMiss": 0,
+          "todayMiss": 0,
+          "weekMiss": 0,
+          "monthMiss": 0,
+          "maxMiss": 0
+        },
+        "9": {
+          "appear": 0,
+          "nowMiss": 0,
+          "todayMiss": 0,
+          "weekMiss": 0,
+          "monthMiss": 0,
+          "maxMiss": 0
+        }
+      },
+      "3": {
+        "0": {
+          "appear": 0,
+          "nowMiss": 0,
+          "todayMiss": 0,
+          "weekMiss": 0,
+          "monthMiss": 0,
+          "maxMiss": 0
+        },
+        "1": {
+          "appear": 0,
+          "nowMiss": 0,
+          "todayMiss": 0,
+          "weekMiss": 0,
+          "monthMiss": 0,
+          "maxMiss": 0
+        },
+        "2": {
+          "appear": 0,
+          "nowMiss": 0,
+          "todayMiss": 0,
+          "weekMiss": 0,
+          "monthMiss": 0,
+          "maxMiss": 0
+        },
+        "3": {
+          "appear": 0,
+          "nowMiss": 0,
+          "todayMiss": 0,
+          "weekMiss": 0,
+          "monthMiss": 0,
+          "maxMiss": 0
+        },
+        "4": {
+          "appear": 0,
+          "nowMiss": 0,
+          "todayMiss": 0,
+          "weekMiss": 0,
+          "monthMiss": 0,
+          "maxMiss": 0
+        },
+        "5": {
+          "appear": 0,
+          "nowMiss": 0,
+          "todayMiss": 0,
+          "weekMiss": 0,
+          "monthMiss": 0,
+          "maxMiss": 0
+        },
+        "6": {
+          "appear": 0,
+          "nowMiss": 0,
+          "todayMiss": 0,
+          "weekMiss": 0,
+          "monthMiss": 0,
+          "maxMiss": 0
+        },
+        "7": {
+          "appear": 0,
+          "nowMiss": 0,
+          "todayMiss": 0,
+          "weekMiss": 0,
+          "monthMiss": 0,
+          "maxMiss": 0
+        },
+        "8": {
+          "appear": 0,
+          "nowMiss": 0,
+          "todayMiss": 0,
+          "weekMiss": 0,
+          "monthMiss": 0,
+          "maxMiss": 0
+        },
+        "9": {
+          "appear": 0,
+          "nowMiss": 0,
+          "todayMiss": 0,
+          "weekMiss": 0,
+          "monthMiss": 0,
+          "maxMiss": 0
+        }
+      },
+      "4": {
+        "0": {
+          "appear": 0,
+          "nowMiss": 0,
+          "todayMiss": 0,
+          "weekMiss": 0,
+          "monthMiss": 0,
+          "maxMiss": 0
+        },
+        "1": {
+          "appear": 0,
+          "nowMiss": 0,
+          "todayMiss": 0,
+          "weekMiss": 0,
+          "monthMiss": 0,
+          "maxMiss": 0
+        },
+        "2": {
+          "appear": 0,
+          "nowMiss": 0,
+          "todayMiss": 0,
+          "weekMiss": 0,
+          "monthMiss": 0,
+          "maxMiss": 0
+        },
+        "3": {
+          "appear": 0,
+          "nowMiss": 0,
+          "todayMiss": 0,
+          "weekMiss": 0,
+          "monthMiss": 0,
+          "maxMiss": 0
+        },
+        "4": {
+          "appear": 0,
+          "nowMiss": 0,
+          "todayMiss": 0,
+          "weekMiss": 0,
+          "monthMiss": 0,
+          "maxMiss": 0
+        },
+        "5": {
+          "appear": 0,
+          "nowMiss": 0,
+          "todayMiss": 0,
+          "weekMiss": 0,
+          "monthMiss": 0,
+          "maxMiss": 0
+        },
+        "6": {
+          "appear": 0,
+          "nowMiss": 0,
+          "todayMiss": 0,
+          "weekMiss": 0,
+          "monthMiss": 0,
+          "maxMiss": 0
+        },
+        "7": {
+          "appear": 0,
+          "nowMiss": 0,
+          "todayMiss": 0,
+          "weekMiss": 0,
+          "monthMiss": 0,
+          "maxMiss": 0
+        },
+        "8": {
+          "appear": 0,
+          "nowMiss": 0,
+          "todayMiss": 0,
+          "weekMiss": 0,
+          "monthMiss": 0,
+          "maxMiss": 0
+        },
+        "9": {
+          "appear": 0,
+          "nowMiss": 0,
+          "todayMiss": 0,
+          "weekMiss": 0,
+          "monthMiss": 0,
+          "maxMiss": 0
+        }
+      },
+      "5": {
+        "0": {
+          "appear": 0,
+          "nowMiss": 0,
+          "todayMiss": 0,
+          "weekMiss": 0,
+          "monthMiss": 0,
+          "maxMiss": 0
+        },
+        "1": {
+          "appear": 0,
+          "nowMiss": 0,
+          "todayMiss": 0,
+          "weekMiss": 0,
+          "monthMiss": 0,
+          "maxMiss": 0
+        },
+        "2": {
+          "appear": 0,
+          "nowMiss": 0,
+          "todayMiss": 0,
+          "weekMiss": 0,
+          "monthMiss": 0,
+          "maxMiss": 0
+        },
+        "3": {
+          "appear": 0,
+          "nowMiss": 0,
+          "todayMiss": 0,
+          "weekMiss": 0,
+          "monthMiss": 0,
+          "maxMiss": 0
+        },
+        "4": {
+          "appear": 0,
+          "nowMiss": 0,
+          "todayMiss": 0,
+          "weekMiss": 0,
+          "monthMiss": 0,
+          "maxMiss": 0
+        },
+        "5": {
+          "appear": 0,
+          "nowMiss": 0,
+          "todayMiss": 0,
+          "weekMiss": 0,
+          "monthMiss": 0,
+          "maxMiss": 0
+        },
+        "6": {
+          "appear": 0,
+          "nowMiss": 0,
+          "todayMiss": 0,
+          "weekMiss": 0,
+          "monthMiss": 0,
+          "maxMiss": 0
+        },
+        "7": {
+          "appear": 0,
+          "nowMiss": 0,
+          "todayMiss": 0,
+          "weekMiss": 0,
+          "monthMiss": 0,
+          "maxMiss": 0
+        },
+        "8": {
+          "appear": 0,
+          "nowMiss": 0,
+          "todayMiss": 0,
+          "weekMiss": 0,
+          "monthMiss": 0,
+          "maxMiss": 0
+        },
+        "9": {
+          "appear": 0,
+          "nowMiss": 0,
+          "todayMiss": 0,
+          "weekMiss": 0,
+          "monthMiss": 0,
+          "maxMiss": 0
+        }
+      }
+    }
+  }
+}

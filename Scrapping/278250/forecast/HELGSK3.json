@@ -1,0 +1,169 @@
+{
+  "code": "HELGSK3",
+  "collected_at": "2026-11-21T01:36:44.243407+00:00",
+  "response": {
+    "success": true,
+    "data": [
+      {
+        "series": null,
+        "content": [
+          {
+            "numbers": [
+              "9",
+              "10",
+              "13",
+              "8",
+              "14"
+            ],
+            "isOdd": false,
+            "isBig": false
+          }
+        ]
+      },
+      {
+        "series": "3922117",
+        "content": [
+          {
+            "numbers": [
+              "10",
+              "11",
+              "13",
+              "8",
+              "14"
+            ],
+            "isOdd": false,
+            "isBig": true
+          }
+        ]
+      },
+      {
+        "series": "3922116",
+        "content": [
+          {
+            "numbers": [
+              "10",
+              "11",
+              "13",
+              "8",
+              "14"
+            ],
+            "isOdd": false,
+            "isBig": true
+          }
+        ]
+      },
+      {
+        "series": "3922115",
+        "content": [
+          {
+            "numbers": [
+              "10",
+              "9",
+              "11",
+              "12",
+              "8"
+            ],
+            "isOdd": false,
+            "isBig": false
+          }
+        ]
+      },
+      {
+        "series": "3922114",
+        "content": [
+          {
+            "numbers": [
+              "10",
+              "9",
+              "13",
+              "8",
+              "14"
+            ],
+            "isOdd": false,
+            "isBig": false
+          }
+        ]
+      },
+      {
+        "series": "3922113",
+        "content": [
+          {
+            "numbers": [
+              "10",
+              "9",
+              "13",
+              "8",
+              "14"
+            ],
+            "isOdd": false,
+            "isBig": false
+          }
+        ]
+      },
+      {
+        "series": "3922112",
+        "content": [
+          {
+            "numbers": [
+              "10",
+              "9",
+              "13",
+              "8",
+              "14"
+            ],
+            "isOdd": false,
+            "isBig": false
+          }
+        ]
+      },
+      {
+        "series": "3922111",
+        "content": [
+          {
+            "numbers": [
+              "10",
+              "9",
+              "13",
+              "8",
+              "14"
+            ],
+            "isOdd": false,
+            "isBig": false
+          }
+        ]
+      },
+      {
+        "series": "3922110",
+        "content": [
+          {
+            "numbers": [
+              "10",
+              "9",
+              "13",
+              "14",
+              "12"
+            ],
+            "isOdd": false,
+            "isBig": true
+          }
+        ]
+      },
+      {
+        "series": "3922109",
+        "content": [
+          {
+            "numbers": [
+              "10",
+              "9",
+              "13",
+              "11",
+              "14"
+            ],
+            "isOdd": true,
+            "isBig": true
+          }
+        ]
+      }
+    ]
+  }
+}

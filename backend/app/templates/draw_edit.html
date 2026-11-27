@@ -1,0 +1,25 @@
+{% extends "base.html" %}
+{% block content %}
+<div class="panel">
+  <form method="post">
+    <div class="form-grid">
+      <div><label>Code</label><input value="{{ draw.code }}" disabled/></div>
+      <div><label>期号</label><input name="series" value="{{ draw.series }}"/></div>
+      <div><label>号码 (逗号分隔)</label><input name="numbers" value="{{ draw.numbers }}"/></div>
+      <div><label>开奖时间</label><input name="win_time" value="{{ draw.win_time or '' }}"/></div>
+      <div><label>下期期号</label><input name="next_series" value="{{ draw.next_series or '' }}"/></div>
+      <div><label>下期时间</label><input name="next_date" value="{{ draw.next_date or '' }}"/></div>
+      <div><label>一等奖注数</label><input name="first_prize_count" value="{{ draw.first_prize_count or '' }}"/></div>
+      <div><label>奖池</label><input name="prize_pool" value="{{ draw.prize_pool or '' }}"/></div>
+      <div><label>销售额</label><input name="sales" value="{{ draw.sales or '' }}"/></div>
+    </div>
+    <div class="row" style="margin-top:12px">
+      <label><input type="checkbox" name="is_latest" {% if draw.is_latest %}checked{% endif %}/> 标记为最新一期</label>
+    </div>
+    <div class="row" style="margin-top:14px">
+      <button class="btn" type="submit">保存</button>
+      <a class="btn secondary" href="/admin/draws">返回</a>
+    </div>
+  </form>
+</div>
+{% endblock %}

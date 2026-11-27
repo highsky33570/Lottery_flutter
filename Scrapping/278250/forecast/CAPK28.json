@@ -1,0 +1,169 @@
+{
+  "code": "CAPK28",
+  "collected_at": "2026-11-21T01:36:14.195389+00:00",
+  "response": {
+    "success": true,
+    "data": [
+      {
+        "series": null,
+        "content": [
+          {
+            "numbers": [
+              "11",
+              "18",
+              "15",
+              "8",
+              "10"
+            ],
+            "isOdd": false,
+            "isBig": false
+          }
+        ]
+      },
+      {
+        "series": "3509095",
+        "content": [
+          {
+            "numbers": [
+              "11",
+              "18",
+              "12",
+              "9",
+              "10"
+            ],
+            "isOdd": false,
+            "isBig": false
+          }
+        ]
+      },
+      {
+        "series": "3509094",
+        "content": [
+          {
+            "numbers": [
+              "18",
+              "13",
+              "8",
+              "5",
+              "20"
+            ],
+            "isOdd": false,
+            "isBig": false
+          }
+        ]
+      },
+      {
+        "series": "3509093",
+        "content": [
+          {
+            "numbers": [
+              "11",
+              "18",
+              "13",
+              "15",
+              "20"
+            ],
+            "isOdd": true,
+            "isBig": true
+          }
+        ]
+      },
+      {
+        "series": "3509092",
+        "content": [
+          {
+            "numbers": [
+              "11",
+              "18",
+              "12",
+              "8",
+              "10"
+            ],
+            "isOdd": false,
+            "isBig": false
+          }
+        ]
+      },
+      {
+        "series": "3509091",
+        "content": [
+          {
+            "numbers": [
+              "18",
+              "15",
+              "8",
+              "10",
+              "9"
+            ],
+            "isOdd": false,
+            "isBig": false
+          }
+        ]
+      },
+      {
+        "series": "3509090",
+        "content": [
+          {
+            "numbers": [
+              "18",
+              "11",
+              "12",
+              "8",
+              "10"
+            ],
+            "isOdd": false,
+            "isBig": false
+          }
+        ]
+      },
+      {
+        "series": "3509089",
+        "content": [
+          {
+            "numbers": [
+              "11",
+              "18",
+              "13",
+              "15",
+              "9"
+            ],
+            "isOdd": true,
+            "isBig": false
+          }
+        ]
+      },
+      {
+        "series": "3509088",
+        "content": [
+          {
+            "numbers": [
+              "11",
+              "12",
+              "15",
+              "10",
+              "9"
+            ],
+            "isOdd": true,
+            "isBig": false
+          }
+        ]
+      },
+      {
+        "series": "3509087",
+        "content": [
+          {
+            "numbers": [
+              "15",
+              "13",
+              "8",
+              "10",
+              "9"
+            ],
+            "isOdd": true,
+            "isBig": false
+          }
+        ]
+      }
+    ]
+  }
+}

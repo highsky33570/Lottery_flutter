@@ -1,0 +1,32 @@
+{
+  "source": "278250",
+  "generated_at": "2026-11-21T00:00:00.000000+00:00",
+  "news": [
+    {"id": "1783", "title": "福彩3D技巧之对形态的不同观点"},
+    {"id": "1784", "title": "福彩3D投注技巧之组三细分法"},
+    {"id": "1787", "title": "福彩3D技巧之巧用数值定组六复式"},
+    {"id": "1788", "title": "福彩3D之跨度的余数选择法"},
+    {"id": "1789", "title": "福彩3D之号码差值投注法则"}
+  ],
+  "experts": [
+    {"id": 1, "author": "红蓝分析师", "title": "双色球关注冷号回补", "summary": "样例内容", "score": 92, "gameCode": "FCSSQ"},
+    {"id": 2, "author": "和大乐透", "title": "前区跨度偏大", "summary": "样例内容", "score": 88, "gameCode": "CJDLT"},
+    {"id": 3, "author": "3D定位组", "title": "福彩3D组和形态参考", "summary": "样例内容", "score": 85, "gameCode": "FC3D"},
+    {"id": 4, "author": "快乐8速递", "title": "快乐8区段均衡选号", "summary": "样例内容", "score": 80, "gameCode": "FCKL8"}
+  ],
+  "modules": [
+    {"id": "rules", "title": "玩法规则", "icon": "menu_book", "ready": true},
+    {"id": "boot", "title": "开机号", "icon": "pin", "ready": true},
+    {"id": "master", "title": "大师方案", "icon": "workspace_premium", "ready": true},
+    {"id": "share", "title": "幸运晒票", "icon": "photo_library", "ready": false},
+    {"id": "expert", "title": "专家推荐", "icon": "military_tech", "ready": true},
+    {"id": "topic", "title": "专家专题", "icon": "auto_stories", "ready": true},
+    {"id": "live", "title": "选号直播", "icon": "live_tv", "ready": true},
+    {"id": "replay", "title": "出球回放", "icon": "videocam", "ready": true}
+  ],
+  "lives": [
+    {"id": 1, "title": "双色球晚间选号室", "host": "红蓝分析师", "status": "live", "url": null, "gameCode": "FCSSQ"},
+    {"id": 2, "title": "大乐透开奖解读", "host": "和大乐透", "status": "upcoming", "url": null, "gameCode": "CJDLT"},
+    {"id": 3, "title": "3D午间复盘", "host": "3D定位组", "status": "ended", "url": null, "gameCode": "FC3D"}
+  ]
+}

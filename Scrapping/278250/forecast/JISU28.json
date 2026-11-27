@@ -1,0 +1,169 @@
+{
+  "code": "JISU28",
+  "collected_at": "2026-11-18T22:36:13.598914+00:00",
+  "response": {
+    "success": true,
+    "data": [
+      {
+        "series": null,
+        "content": [
+          {
+            "numbers": [
+              "14",
+              "12",
+              "16",
+              "8",
+              "11"
+            ],
+            "isOdd": false,
+            "isBig": false
+          }
+        ]
+      },
+      {
+        "series": "74487448",
+        "content": [
+          {
+            "numbers": [
+              "14",
+              "12",
+              "16",
+              "9",
+              "11"
+            ],
+            "isOdd": false,
+            "isBig": false
+          }
+        ]
+      },
+      {
+        "series": "74487447",
+        "content": [
+          {
+            "numbers": [
+              "14",
+              "12",
+              "15",
+              "9",
+              "10"
+            ],
+            "isOdd": false,
+            "isBig": false
+          }
+        ]
+      },
+      {
+        "series": "74487446",
+        "content": [
+          {
+            "numbers": [
+              "14",
+              "12",
+              "16",
+              "8",
+              "10"
+            ],
+            "isOdd": false,
+            "isBig": false
+          }
+        ]
+      },
+      {
+        "series": "74487445",
+        "content": [
+          {
+            "numbers": [
+              "14",
+              "12",
+              "16",
+              "8",
+              "9"
+            ],
+            "isOdd": false,
+            "isBig": false
+          }
+        ]
+      },
+      {
+        "series": "74487444",
+        "content": [
+          {
+            "numbers": [
+              "14",
+              "12",
+              "16",
+              "8",
+              "9"
+            ],
+            "isOdd": false,
+            "isBig": false
+          }
+        ]
+      },
+      {
+        "series": "74487443",
+        "content": [
+          {
+            "numbers": [
+              "14",
+              "12",
+              "15",
+              "8",
+              "9"
+            ],
+            "isOdd": false,
+            "isBig": false
+          }
+        ]
+      },
+      {
+        "series": "74487442",
+        "content": [
+          {
+            "numbers": [
+              "14",
+              "16",
+              "15",
+              "8",
+              "9"
+            ],
+            "isOdd": false,
+            "isBig": true
+          }
+        ]
+      },
+      {
+        "series": "74487441",
+        "content": [
+          {
+            "numbers": [
+              "14",
+              "12",
+              "16",
+              "8",
+              "10"
+            ],
+            "isOdd": false,
+            "isBig": false
+          }
+        ]
+      },
+      {
+        "series": "74487440",
+        "content": [
+          {
+            "numbers": [
+              "16",
+              "15",
+              "12",
+              "8",
+              "9"
+            ],
+            "isOdd": false,
+            "isBig": false
+          }
+        ]
+      }
+    ]
+  }
+}

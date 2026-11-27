@@ -1,0 +1,16 @@
+[Unit]
+Description=CN Lottery Backend API
+After=network.target
+
+[Service]
+Type=simple
+WorkingDirectory=/opt/cn-lottery
+EnvironmentFile=/opt/cn-lottery/.env
+ExecStart=/opt/cn-lottery/cn-lottery-backend
+Restart=always
+RestartSec=5
+User=root
+LimitNOFILE=65535
+
+[Install]
+WantedBy=multi-user.target
